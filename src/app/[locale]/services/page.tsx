@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { getLocale } from 'next-intl/server'
+import { setRequestLocale } from 'next-intl/server'
 import ServiceCardLink from '@/components/ServiceCardLink'
 import { SERVICES } from '@/config/services'
 import { MEDIA_BASE } from '@/config/media'
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: isArabic
       ? 'خدماتنا | إنتاج سينمائي وتجارب رقمية | بريمييرا لايف'
-      : 'Our Services | Cinematic Production & Digital Experiences | Premiera Live',
+      : 'Our Services | Film Production & Digital Experiences',
     description: isArabic
       ? 'خدماتنا في الخبر: إنتاج أفلام وتصوير وتغطية فعاليات وبث مباشر، إضافة إلى مواقع وتطبيقات وأنظمة حجز ومساعدات ذكية بالعربية والإنجليزية.'
       : 'Cinema, photography, event coverage, and live streaming in Al Khobar — plus bilingual websites, apps, booking systems, and AI assistants.',
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: isArabic
         ? 'خدماتنا | إنتاج سينمائي وتجارب رقمية | بريمييرا لايف'
-        : 'Our Services | Cinematic Production & Digital Experiences | Premiera Live',
+        : 'Our Services | Film Production & Digital Experiences',
       description: isArabic
         ? 'كل خدماتنا في الخبر بالسعودية: إنتاج سينمائي وتجارب رقمية.'
         : 'All our services in Al Khobar, Saudi Arabia: cinematic production and digital experiences.',
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: 'summary_large_image',
       title: isArabic
         ? 'خدماتنا | إنتاج سينمائي وتجارب رقمية | بريمييرا لايف'
-        : 'Our Services | Cinematic Production & Digital Experiences | Premiera Live',
+        : 'Our Services | Film Production & Digital Experiences',
       description: isArabic
         ? 'كل خدماتنا في الخبر بالسعودية: إنتاج سينمائي وتجارب رقمية.'
         : 'All our services in Al Khobar, Saudi Arabia: cinematic production and digital experiences.',
@@ -82,9 +82,14 @@ const DIVISIONS = [
   },
 ]
 
-export default async function ServicesIndexPage() {
-  const locale = await getLocale()
-  const isArabic = locale === 'ar'
+export default async function ServicesIndexPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>
+}) {
+  const { locale: urlLocale } = await params
+  setRequestLocale(urlLocale)
+  const isArabic = urlLocale === 'ar'
 
   const servicesLabel = isArabic ? 'خدماتنا' : 'OUR SERVICES'
   const cinematicLabel = isArabic ? 'الإنتاج السينمائي' : 'CINEMATIC PRODUCTION'
@@ -164,7 +169,7 @@ export default async function ServicesIndexPage() {
             return (
               <ServiceCardLink
                 key={slug}
-                href={`/${locale}/services/${slug}`}
+                href={`/${urlLocale}/services/${slug}`}
                 name={isArabic ? svc.nameAr : svc.nameEn}
                 description={isArabic ? svc.valuePropAr : svc.valuePropEn}
                 isArabic={isArabic}
@@ -199,7 +204,7 @@ export default async function ServicesIndexPage() {
               return (
                 <ServiceCardLink
                   key={slug}
-                  href={`/${locale}/services/${slug}`}
+                  href={`/${urlLocale}/services/${slug}`}
                   name={isArabic ? svc.nameAr : svc.nameEn}
                   description={isArabic ? svc.valuePropAr : svc.valuePropEn}
                   isArabic={isArabic}
