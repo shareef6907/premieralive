@@ -19,11 +19,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const canonical = `${domain}/${locale}/film-production-company-saudi-arabia`
   return {
     title: isArabic
-      ? 'شركة إنتاج أفلام وبث مباشر في السعودية | بريمييرا لايف'
+      ? 'شركة إنتاج أفلام في السعودية | بريمييرا لايف'
       : 'Film Production Company in Saudi Arabia | Premiera Live',
     description: isArabic
-      ? 'بريمييرا لايف شركة إنتاج أفلام وبث مباشر في الخبر. ننتج الأفلام التجارية وأفلام الشركات والوثائقيات والتصوير والبث متعدد الكاميرات في أنحاء السعودية.'
-      : 'Premiera Live is a film production company in Al Khobar — commercial films, corporate videos, documentaries, and multi-camera live broadcasts.',
+      ? 'شركة إنتاج أفلام في السعودية مقرها الخبر: أفلام تجارية ومؤسسية ووثائقيات وتغطية فعاليات وبث مباشر، بطاقم واحد من التصوير إلى المونتاج.'
+      : 'Film production company in Saudi Arabia based in Al Khobar — commercials, corporate films, documentaries, event coverage and live streaming.',
     alternates: {
       canonical,
       languages: {
@@ -34,22 +34,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     openGraph: {
       title: isArabic
-        ? 'شركة إنتاج أفلام وبث مباشر في السعودية | بريمييرا لايف'
+        ? 'شركة إنتاج أفلام في السعودية | بريمييرا لايف'
         : 'Film Production Company in Saudi Arabia | Premiera Live',
       description: isArabic
-        ? 'بريمييرا لايف شركة إنتاج أفلام وبث مباشر في الخبر. ننتج الأفلام التجارية وأفلام الشركات والوثائقيات والتصوير والبث متعدد الكاميرات في أنحاء السعودية.'
-        : 'Premiera Live is a film production company in Al Khobar offering live streaming, multi-camera broadcasts, commercial films, corporate videos, documentaries, photography, and animation across Saudi Arabia.',
+        ? 'شركة إنتاج أفلام في السعودية مقرها الخبر: أفلام تجارية ومؤسسية ووثائقيات وتغطية فعاليات وبث مباشر، بطاقم واحد من التصوير إلى المونتاج.'
+        : 'Premiera Live is a film production company in Al Khobar producing commercial films, corporate videos, documentaries, event coverage and live broadcasts across Saudi Arabia.',
       url: canonical,
       locale: isArabic ? 'ar_SA' : 'en_SA',
     },
     twitter: {
       card: 'summary_large_image',
       title: isArabic
-        ? 'شركة إنتاج أفلام وبث مباشر في السعودية | بريمييرا لايف'
+        ? 'شركة إنتاج أفلام في السعودية | بريمييرا لايف'
         : 'Film Production Company in Saudi Arabia | Premiera Live',
       description: isArabic
-        ? 'بريمييرا لايف شركة إنتاج أفلام وبث مباشر في الخبر. ننتج الأفلام التجارية وأفلام الشركات والوثائقيات والتصوير والبث متعدد الكاميرات في أنحاء السعودية.'
-        : 'Premiera Live is a film production company in Al Khobar offering live streaming, multi-camera broadcasts, commercial films, corporate videos, documentaries, photography, and animation across Saudi Arabia.',
+        ? 'شركة إنتاج أفلام في السعودية مقرها الخبر: أفلام تجارية ومؤسسية ووثائقيات وتغطية فعاليات وبث مباشر، بطاقم واحد من التصوير إلى المونتاج.'
+        : 'Premiera Live is a film production company in Al Khobar producing commercial films, corporate videos, documentaries, event coverage and live broadcasts across Saudi Arabia.',
     },
   }
 }
@@ -75,6 +75,116 @@ export default async function FilmProductionPage({ params }: Props) {
   const citiesHeadingAr = 'أين نصوّر'
   const citiesEn = "We are the Eastern Province's local production company — Al Khobar, Dammam, Dhahran, and Jubail are home ground, with no travel premium and no imported crews. We also produce across Riyadh, Jeddah, and the wider Kingdom, and our team has filmed throughout the Gulf for over fifteen years."
   const citiesAr = 'نعمل من الخبر بوصفنا شركة الإنتاج المحلية للمنطقة الشرقية — الخبر والدمام والظهران والجبيل أرضنا، بلا رسوم سفر وبلا طواقم مستوردة. وننتج أيضًا في الرياض وجدة وبقية مناطق المملكة، وقد صوّر فريقنا في أنحاء الخليج لأكثر من خمسة عشر عامًا.'
+
+  // ── NEW: who across the Kingdom commissions film work ──────────────────────
+  const buyersHeadingEn = 'Who across Saudi Arabia commissions film work'
+  const buyersHeadingAr = 'من يطلب إنتاج الأفلام في أنحاء السعودية'
+
+  const buyersEn =
+    'A Kingdom-wide client list is not one market with one buyer. The organisations commissioning film work in Saudi Arabia fall into distinct groups, and the film each group needs is genuinely different in scope, in tone, and in where it has to work. Industrial and energy operators commission films for internal and external audiences at once — safety inductions, plant walkthroughs, competency films, contractor onboarding content, and films about a facility that has to withstand scrutiny from people who were not on the site that day. That work is governed, precise, and unforgiving of imprecision. Healthcare providers commission films that must be accurate enough for a clinical team to approve and a regulator to read without objection: service-line introductions, patient journeys through reception and diagnostics, multilingual assistance, staff recruitment, and training. Hospitality, retail and property operators commission films that sell a place — arrival sequences, amenity tours, sales gallery films, destination introductions, and a rolling supply of short-form edits produced from a single shoot day rather than a shoot day per edit. Government bodies, public institutions and corporate headquarters commission films with a different constraint again: the tone must stay factual, every claim must be one the organisation can defend, and the film usually has to survive being shown to someone who was not in the room when it was made. Financial, professional and B2B service firms commission films that replace a dense written explanation with something people will actually watch — how a service works, how a process runs, what working with the firm is like, and the specific competence that separates it from a generalist. Educational and training providers commission films that replace a training day with a repeatable asset, including orientation content and course material that has to stay consistent as the material changes. And media, cultural and event producers commission the hardest work of all — documentaries, live multi-camera broadcasts, and event coverage where the schedule cannot slip and there is no second take.\n\nWhat links them is not the sector. It is the requirement that the film holds up when it is shown to somebody who was not on set, and that it still holds up a year later when the organisation has changed. That is why our process does not change shape between a documentary and a safety induction. Same crew, same cameras, same edit suite, same standard of proof.'
+  const buyersAr =
+    'قائمة العملاء في أنحاء المملكة ليست سوقًا واحدًا ومشترٍ واحدًا. فالجهات التي تطلب إنتاج الأفلام في السعودية تنتمي إلى مجموعات متمايزة، والفيلم الذي يحتاجه كل منها يختلف فعليًا في النطاق والنبرة ومكان العرض. فالجهات الصناعية والطاقة تطلب أفلامًا لجمهور داخلي وخارجي معًا — تأهيل السلامة، وجولات في المنشأة، وأفلام الكفاءة، ومحتوى تأهيل المقاولين، وأفلام عن منشأة يجب أن تصمد أمام من لم يكونوا في الموقع يوم التصوير. وهذا العمل منضبط ودقيق ولا يحتمل عدم الدقة. ويطلب مقدمو الرعاية الصحية أفلامًا يجب أن تكون دقيقة بما يكفي ليوافق عليها فريق سريري ويقرأها جهة رقابية دون اعتراض: تقديم خطوط الخدمة، ورحلة المريض عبر الاستقبال والتشخيص، والمساعدة متعددة اللغات، وتوظيف الكوادر، والتدريب. ويطلب مشغّلو الضيافة والتجزئة والعقارات أفلامًا تبيع مكانًا — تسلسل الوصول، وجولات المرافق، وأفلام صالات البيع، وتقديم الوجهات، ومجرى مستمر من المقاطع القصيرة يُنتج من يوم تصوير واحد بدل يوم تصوير لكل مقطع. أما الجهات الحكومية والمؤسسات العامة والشركات القابئة فتطلب أفلامًا بقيد مختلف: يجب أن تبقى النبرة واقعية، وأن يكون كل ادعاء تستطيع الجهة الدفاع عنه، وأن يصمد الفيلم عادةً أمام من لم يكن في القاعة حين صُنع. وتطلب شركات المالية والخدمات المهنية والأعمال بين الشركات أفلامًا تحل محل شرح مكتوب كثيف بشيء يشاهده الناس فعلًا — كيف تعمل الخدمة، وكيف يسير الإجراء، وما معنى العمل مع الشركة، والكفاءة المحددة التي تفصلها عن غيرها. وتطلب المؤسسات التعليمية والتدريبية أفلامًا تستبدل يوم تدريب بأصل قابل للتكرار، بما في ذلك محتوى التوجيه ومحتوى الدورات الذي يجب أن يبقى متسقًا مع تغيّر المادة. وأما الجهات الإعلامية والثقافية ومنظورو الفعاليات فيطلبون أصعب العمل على الإطلاق — الأفلام الوثائقية، والبث المباشر متعدد الكاميرات، وتغطية الفعاليات حيث الجدول لا يحتمل التأخير ولا توجد محاولة ثانية.\n\nوالذي يجمعهم ليس القطاع، بل شرط واحد: أن يصمد الفيلم أمام من لم يكن حاضرًا عند التصوير، وأن يظل صامدًا بعد عام حين تكون الجهة قد تغيّرت. ولهذا لا يتغير شكل عمليتنا بين فيلم وثائقي وفيلم تأهيل سلامة. الطاقم نفسه، والكاميرات نفسها، واستوديو المونتاج نفسه، ومعيار الإثبات نفسه.'
+
+  // ── NEW: what we actually shoot, by service line ───────────────────────────
+  const workHeadingEn = 'What we shoot, service by service'
+  const workHeadingAr = 'ماذا نصوّر بحسب نوع الخدمة'
+
+  const workEn = [
+    {
+      title: 'Commercial and campaign films',
+      body: 'Concept, script, storyboards, production, and delivery for brand campaigns, cut in versions for television, streaming, and the short-form feeds your audience actually uses. Bilingual deliverables are standard, not an upgrade.',
+      href: '/services/commercial-film-production-saudi-arabia',
+    },
+    {
+      title: 'Corporate and institutional films',
+      body: 'Company films, executive interviews, service introductions, and internal communication — the films that have to explain an organisation to people who already work there and to people who do not yet know it exists.',
+      href: '/services/corporate-video-production-saudi-arabia',
+    },
+    {
+      title: 'Documentary and brand story films',
+      body: 'Long-form and short-form documentary work built around real people and real operations, where the interview carries the film and the footage gives it weight. We shoot and edit it as a documentary, not as a narrated montage.',
+      href: '/services/documentary-production-saudi-arabia',
+    },
+    {
+      title: 'Event coverage and multi-camera live streaming',
+      body: 'Conferences, exhibitions, launches, and corporate gatherings, covered with planned camera positions and delivered as a highlight reel, speaker edits, and same-day social cuts. Live broadcasts switch between cameras in real time.',
+      href: '/services/event-coverage-saudi-arabia',
+    },
+    {
+      title: 'Podcast and interview production',
+      body: 'Multi-camera interview and podcast recording, including a mobile setup that travels to your location, plus the edit, the sound mix, and the show notes that make an episode publishable rather than merely recorded.',
+      href: '/podcast-production-saudi-arabia',
+    },
+    {
+      title: 'Photography and commercial stills',
+      body: 'Photography produced on the same schedule and with the same crew as a film shoot, so stills for a report, a press release, or a campaign can be captured on a single visit instead of a second one.',
+      href: '/services/professional-photography-saudi-arabia',
+    },
+    {
+      title: 'Animation, CGI and product visualisation',
+      body: 'Explainer films, product visualisation, idents, and commercial animation, produced in-house for projects where the subject cannot be filmed or the process needs to be shown more clearly than a camera can show it.',
+      href: '/services/animation-cgi-studio-saudi-arabia',
+    },
+    {
+      title: 'Training, safety and industrial films',
+      body: 'Site inductions, competency films, task-based safety briefings, and equipment operation content — made on a live site, from that site’s own procedures as the source material.',
+      href: '/training-video-production-saudi-arabia',
+    },
+  ]
+
+  const workAr = [
+    {
+      title: 'أفلام تجارية وحملات إعلانية',
+      body: 'الفكرة والسيناريو واللوحات والإنتاج والتسليم لحملات العلامات، بنسخ مخصصة للتلفزيون والبث المباشر وخلاصات القصيرة التي يستخدمها جمهورك فعلًا. والمخرجات ثنائية اللغة أمر معياري لا إضافة.',
+      href: '/services/commercial-film-production-saudi-arabia',
+    },
+    {
+      title: 'أفلام مؤسسية ومؤسساتية',
+      body: 'أفلام الشركات ومقابلات التنفيذيين وتقديم الخدمات ومراسلات الاتصال الداخلي — الأفلام التي يجب أن تشرح جهة لمن يعمل فيها أصلًا ومن لا يعرفها بعد.',
+      href: '/services/corporate-video-production-saudi-arabia',
+    },
+    {
+      title: 'أفلام وثائقية وقصص علامات',
+      body: 'أعمال وثائقية طويلة وقصيرة مبنية على أشخاص حقيقيين وعمليات حقيقية، حيث تحمل المقابلة الفيلم وتمنحه المقاطع ثقله. نصوّره وننتجه كوثائقي لا كمقطع مركّب مع تعليق صوتي.',
+      href: '/services/documentary-production-saudi-arabia',
+    },
+    {
+      title: 'تغطية الفعاليات والبث المباشر متعدد الكاميرات',
+      body: 'المؤتمرات والمعارض والإطلاقات والمناسبات الشركات، بتغطية بمواقع كاميرات مخطط لها وتُسلَّم كشريط لأبرز اللحظات ومقتطفات للمتحدثين ومقاطع اجتماعية في اليوم ذاته. ويجرى البث المباشر بالتبديل بين الكاميرات في الوقت الحقيقي.',
+      href: '/services/event-coverage-saudi-arabia',
+    },
+    {
+      title: 'إنتاج البودكاست والمقابلات',
+      body: 'تسجيل المقابلات والبودكاست بعدة كاميرات، بما في ذلك إعداد متنقل ينتقل إلى موقعك، إضافة إلى المونتاج ومزج الصوت وملاحظات الحلقة التي تجعل الحلقة جاهزة للنشر لا مصوَّرة فحسب.',
+      href: '/podcast-production-saudi-arabia',
+    },
+    {
+      title: 'التصوير الفوتوغرافي والصور التجارية',
+      body: 'تصوير فوتوغرافي يُنتج بالجدول نفسه والطاقم نفسه الذي ينتج الفيلم، فتُلتقط الصور لتقرير أو بيان صحفي أو حملة في زيارة واحدة بدل زيارة ثانية.',
+      href: '/services/professional-photography-saudi-arabia',
+    },
+    {
+      title: 'الرسوم المتحركة وCGI وتخزين المنتجات',
+      body: 'أفلام توضيحية، وتصوير ثلاثي الأبعاد للمنتجات، وهويات بصرية متحركة، ورسوم تجارية، تُنتج داخليًا للمشاريع التي لا يمكن تصوير موضوعها أو التي تحتاج العملية إلى بيان أوضح مما تُظهره الكاميرا.',
+      href: '/services/animation-cgi-studio-saudi-arabia',
+    },
+    {
+      title: 'أفلام التدريب والسلامة والصناعة',
+      body: 'تأهيل المواقع وأفلام الكفاءة وإحاطات السلامة المرتبطة بالمهام ومحتوى تشغيل المعدات — تُنتج في موقع عامل وتُبنى على إجراءات الموقع نفسه بوصفها المادة المصدر.',
+      href: '/training-video-production-saudi-arabia',
+    },
+  ]
+
+  // ── NEW: what to expect when you work with us ──────────────────────────────
+  const expectHeadingEn = 'What working with us actually looks like'
+  const expectHeadingAr = 'ما الذي يعنيه العمل معنا فعليًا'
+
+  const expectEn =
+    'The first conversation is about the purpose, not the format. We ask where the film will run, who will decide they liked it, what the audience has to understand by the end, and whether anything in the plan needs to be approved by someone whose day job is not film. That last question changes more schedules than any other, because an approval step that nobody budgeted for is the most common reason a shoot slips by a week.\n\nThe second conversation is about scope, written down. Deliverables, languages, versions, lengths, and the format each one has to be delivered in. This is where most production disputes actually start — not on the day, not over quality, but because two people had different versions of the same brief in their heads. A written scope means the thing that gets delivered is the thing that was agreed, and it means the edit list is a short conversation rather than a long argument.\n\nOn the production day our producer runs the schedule and the set, our director works with the people on camera, and our camera and sound crew handle the image and the track. You are not asked to manage any of it. If the weather changes, if a space has to be cleared, if a speaker arrives late, or if the light turns out not to work in the room we planned for, that is our problem to solve in the moment — it is what the schedule was built to absorb.\n\nAfter the shoot the edit starts from the rushes and the agreed scope, not from a mood. You get a version to react to, we take the feedback, and we deliver the final films in every format your channels need, in Arabic and English as standard. The raw footage is yours and available on request, because the footage belongs to you even when the film belongs to us to make.\n\nWhat you do not get is a production company that sells you footage you did not ask for, or one that pads a reel with work that has nothing to do with the brief. If a smaller job serves you better, we will say so.'
+  const expectAr =
+    'المحادثة الأولى عن الغرض لا عن الشكل. نسأل أين سيُعرض الفيلم، ومن سيقرر أنه أعجبه، وما الذي يجب أن يفهمه الجمهور في نهايته، وهل يحتاج أي جزء من الخطة إلى موافقة من شخص لا عمله تصوير الأفلام. وآخر هذه الأسئلة يغيّر الجداول أكثر من غيرها، لأن خطوة الموافقة التي لم يُخطَّط لها هي السبب الأكثر شيوعًا لتأخر التصوير أسبوعًا.\n\nوالمحادثة الثانية عن النطاق، مكتوبًا. المخرجات واللغات والنسخ والأطوال وصيغة تسليم كل واحد منها. وهنا تبدأ معظم الخلافات في الإنتاج فعليًا — لا في يوم التصوير ولا حول الجودة، بل لأن شخصين يحملان في رأسهما نسختين مختلفتين من البريف نفسه. والنطاق المكتوب يعني أن ما يُسلَّم هو ما اتُّفق عليه، ويعني أن قائمة المونتاج محادثة قصيرة لا نقاشًا طويلًا.\n\nوفي يوم الإنتاج يدير منتجنا الجدول وموقع التصوير، ويتولى مخرجنا العمل مع الأشخاص أمام الكاميرا، ويتولى طاقم التصوير والصوت الصورة والصوت. ولا يُطلب منك إدارة أي من ذلك. فإذا تغيّر الطقس، أو استدعي المكان الإخلاء، أو تأخر متحدث، أو اتضح أن الضوء لا يعمل في الغرفة التي خططنا لها، فذلك مشكلتنا نحلّها في اللحظة — وهو ما بُني عليه الجدول لاستيعابه.\n\nوبعد التصوير يبدأ المونتاج من اللقطات ومن النطاق المتفق عليه، لا من مزاج. تحصل على نسخة للرد عليها، ونستقبل ملاحظاتك، ونسلّم الأفلام النهائية بكل الصيغ التي تحتاجها قنواتك، بالعربية والإنجليزية بشكل معياري. والمواد الخام ملك لك ومتاحة عند الطلب، لأن المواد المصوّرة ملك لك حتى حين يكون الفيلم مهمتنا نحن أن نصنعه.\n\nوما لن تحصل عليه هو شركة إنتاج تبيعك لقطات لم تطلبها، أو تضيف إلى ملف أعمالها ما لا صلة له بالبريف. وإذا كان عمل أصغر يفي بحاجتك، فسنقول لك ذلك.'
+
+
   const processHeadingEn = 'How a production runs'
   const processHeadingAr = 'كيف يسير الإنتاج'
   const gearHeadingEn = 'What we shoot on'
@@ -153,6 +263,30 @@ export default async function FilmProductionPage({ params }: Props) {
       aEn: 'Every production is scoped to its goal — length, locations, crew size, and post. Call to discuss and we will quote precisely.',
       qAr: 'كم يكلف الإنتاج؟',
       aAr: 'يُحدد نطاق كل إنتاج وفق هدفه — المدة والمواقع وحجم الطاقم وما بعد الإنتاج. اتصل بنا للنقاش وسنقدّم عرضًا دقيقًا.',
+    },
+    {
+      qEn: 'Which cities do you travel to for shoots?',
+      aEn: 'Al Khobar is our base and the Eastern Province is home ground, but we produce across Riyadh, Jeddah, Makkah, Tabuk, Abha, and other cities in the Kingdom. Our crew travels with the full kit wherever the shoot is.',
+      qAr: 'إلى أي مدين تسافرون للتصوير؟',
+      aAr: 'الخبر مقرنا والمنطقة الشرقية أرضنا، لكننا ننتج في الرياض وجدة ومكة وتبوك وأبها ومدن أخرى في المملكة. وينتقل طاقمنا بكامل المعدات إلى أي موقع تصوير.',
+    },
+    {
+      qEn: 'Do you work with client approval and compliance teams?',
+      aEn: 'Yes, and we plan for it from the start. If a film needs sign-off from legal, regulatory, clinical, or safety teams, we agree who reviews what, and by when, before the shoot date is fixed.',
+      qAr: 'هل تعملون مع فرق الاعتماد والامتثال لدى العملاء؟',
+      aAr: 'نعم، ونخطّط لذلك من البداية. إذا كان الفيلم يحتاج اعتمادًا من فريق قانوني أو تنظيمي أو سريري أو للسلامة، نتفق على من يراجع ماذا ومتى قبل تثبيت يوم التصوير.',
+    },
+    {
+      qEn: 'Can one shoot day produce content for several channels?',
+      aEn: 'That is usually the plan. A single production day is designed to cover the campaign film, the short-form edits, the interview material, and the stills, so your channels are not each paying for their own shoot.',
+      qAr: 'هل يمكن ليوم تصوير واحد أن ينتج محتوى لعدة قنوات؟',
+      aAr: 'هذا هو المخطط المعتاد. يُصمَّم يوم الإنتاج الواحد ليغطي فيلم الحملة والمقاطع القصيرة ومادة المقابلات والصور، فلا تدفع كل قناة منك يوم تصوير خاصًا بها.',
+    },
+    {
+      qEn: 'Do you handle filming permits and location clearances?',
+      aEn: 'Our producers arrange filming permissions and work with your site team — hotel management, hospital administration, site safety, or your event office — to agree access routes, restricted areas, and required protective equipment before the date is confirmed.',
+      qAr: 'هل تتولون أذونات التصوير وتصاريح المواقع؟',
+      aAr: 'يتولى منتجونا أذونات التصوير ويعملون مع فريق موقعك — إدارة الفندق أو إدارة المستشفى أو فريق السلامة أو مكتب الفعاليات — للاتفاق على مسارات الدخول والمناطق المقيّدة ومعدات الوقاية المطلوبة قبل تثبيت التاريخ.',
     },
   ]
 
@@ -289,6 +423,96 @@ export default async function FilmProductionPage({ params }: Props) {
           whiteSpace: 'pre-line',
         }}>
           {isArabic ? whyAr : whyEn}
+        </p>
+      </Section>
+
+      {/* Who across Saudi Arabia commissions film work */}
+      <Section elevated>
+        <p style={{
+          fontFamily: 'var(--font-body)', fontWeight: 500,
+          fontSize: 'var(--eyebrow)', letterSpacing: '0.2em',
+          textTransform: 'uppercase', color: 'var(--color-gold)',
+          marginBottom: '1.5rem',
+        }}>
+          {isArabic ? buyersHeadingAr : buyersHeadingEn}
+        </p>
+        <p style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'var(--body)',
+          color: 'var(--color-text-dim)', lineHeight: 1.8,
+          maxWidth: '68ch',
+          whiteSpace: 'pre-line',
+        }}>
+          {isArabic ? buyersAr : buyersEn}
+        </p>
+      </Section>
+
+      {/* What we shoot, service by service */}
+      <Section>
+        <p style={{
+          fontFamily: 'var(--font-body)', fontWeight: 500,
+          fontSize: 'var(--eyebrow)', letterSpacing: '0.2em',
+          textTransform: 'uppercase', color: 'var(--color-gold)',
+          marginBottom: '2.5rem', textAlign: 'center',
+        }}>
+          {isArabic ? workHeadingAr : workHeadingEn}
+        </p>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
+          gap: '1.25rem',
+        }}>
+          {(isArabic ? workAr : workEn).map((w, i) => (
+            <div key={i} style={{
+              padding: '1.5rem',
+              background: 'var(--color-card)',
+              border: '1px solid var(--color-card-border)',
+              borderRadius: 'var(--radius)',
+            }}>
+              <p style={{
+                fontFamily: 'var(--font-display)',
+                fontSize: '1.25rem',
+                color: 'var(--color-text)',
+                lineHeight: 1.2,
+                marginBottom: '0.75rem',
+                letterSpacing: '0.01em',
+              }}>
+                <Link
+                  href={`/${locale}${w.href}`}
+                  style={{ color: 'inherit', textDecoration: 'none' }}
+                >
+                  {w.title}
+                </Link>
+              </p>
+              <p style={{
+                fontFamily: 'var(--font-body)', fontSize: 'var(--body-sm)',
+                color: 'var(--color-text-dim)', lineHeight: 1.7,
+              }}>
+                {w.body}
+              </p>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      {/* What working with us actually looks like */}
+      <Section elevated>
+        <p style={{
+          fontFamily: 'var(--font-body)', fontWeight: 500,
+          fontSize: 'var(--eyebrow)', letterSpacing: '0.2em',
+          textTransform: 'uppercase', color: 'var(--color-gold)',
+          marginBottom: '1.5rem',
+        }}>
+          {isArabic ? expectHeadingAr : expectHeadingEn}
+        </p>
+        <p style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'var(--body)',
+          color: 'var(--color-text-dim)', lineHeight: 1.8,
+          maxWidth: '68ch',
+          whiteSpace: 'pre-line',
+        }}>
+          {isArabic ? expectAr : expectEn}
         </p>
       </Section>
 
