@@ -170,6 +170,21 @@ export default function Footer() {
               {isArabic ? 'إنتاج الأفلام المؤسسية' : 'Corporate Film Production'}
             </Link>
             <Link
+              href={`/${locale}/event-coverage-film-production-saudi-arabia`}
+              style={{
+                fontFamily: 'var(--font-body)',
+                fontSize: 'var(--body-sm)',
+                color: 'rgba(245,244,240,0.55)',
+                textDecoration: 'none',
+                transition: 'color 0.2s',
+                lineHeight: 1.6,
+              }}
+              onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-text)')}
+              onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(245,244,240,0.55)')}
+            >
+              {isArabic ? 'تصوير تغطية الفعاليات' : 'Event Coverage Filming'}
+            </Link>
+            <Link
               href={`/${locale}/how-to-brief-a-film-production-company`}
               style={{
                 fontFamily: 'var(--font-body)',
