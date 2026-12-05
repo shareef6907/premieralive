@@ -43,13 +43,14 @@ echo ""
 
 # --- THE ALWAYS-ON RULE: the Google Indexing API ban ---
 echo "=== THE ALWAYS-ON RULE: the Google Indexing API ban ==="
-COUNT="$(grep -c "indexing\.googleapis\.com" /tmp/pa_diff.txt)"
-echo "  the added lines mentioning indexing.googleapis.com : $COUNT"
+BANNED='indexing\.googleapis\.com'
+COUNT="$(grep -c "$BANNED" /tmp/pa_diff.txt)"
+echo "  the added lines mentioning the banned Indexing API host : $COUNT"
 if [ "$COUNT" = "0" ]; then
   echo "  PASSED - nothing references the Indexing API"
 else
   echo "  VIOLATION - the Indexing API is referenced"
-  grep -n "indexing\.googleapis\.com" /tmp/pa_diff.txt | head -5
+  grep -n "$BANNED" /tmp/pa_diff.txt | head -5
 fi
 echo ""
 
