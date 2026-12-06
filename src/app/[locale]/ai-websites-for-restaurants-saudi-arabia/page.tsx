@@ -45,8 +45,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ? 'مواقع ذكاء اصطناعي للمطاعم في السعودية | بريمييرا لايف'
         : 'AI Websites for Restaurants in Saudi Arabia | Premiera Live',
       description: isArabic
-        ? 'مواقع مطاعم ومقاهي ثنائية اللغة مدعومة بالذكاء الاصطناعي في السعودية.'
-        : 'Bilingual, AI-driven restaurant websites for Saudi Arabia.',
+        ? 'مواقع مطاعم ومقاهي ثنائية اللغة مدعومة بالذكاء الاصطناعي في السعودية — مينيو ذكي وحجز طاولات وطلبات عبر واتساب.'
+        : 'Bilingual, AI-driven restaurant websites for Saudi Arabia — smart menus, table booking, accurate ingredient answers, and WhatsApp ordering.',
     },
   }
 }

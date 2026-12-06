@@ -45,8 +45,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ? 'مواقع الذكاء الاصطناعي للمدارس في السعودية | بريمييرا لايف'
         : 'AI Websites for Schools in Saudi Arabia | Premiera Live',
       description: isArabic
-        ? 'مواقع ثنائية اللغة للمدارس ومجموعات التعليم في السعودية.'
-        : 'Bilingual websites for schools and education groups in Saudi Arabia.',
+        ? 'مواقع ثنائية اللغة للمدارس ومجموعات التعليم في السعودية — استفسارات القبول وبوابة أولياء الأمور وأتمتة التواصل مع الأسر.'
+        : 'Bilingual, AI-driven websites for schools and education groups in Saudi Arabia — admissions enquiries, a parent portal, and parent communication.',
     },
   }
 }

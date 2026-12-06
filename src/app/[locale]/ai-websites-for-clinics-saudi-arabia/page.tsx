@@ -45,8 +45,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ? 'مواقع ذكاء اصطناعي للعيادات في السعودية | بريمييرا لايف'
         : 'AI Websites for Clinics in Saudi Arabia | Premiera Live',
       description: isArabic
-        ? 'مواقع عيادات ثنائية اللغة مدعومة بالذكاء الاصطناعي في السعودية.'
-        : 'Bilingual, AI-powered clinic websites in Saudi Arabia.',
+        ? 'مواقع عيادات ثنائية اللغة مدعومة بالذكاء الاصطناعي في السعودية — بحث طبيب ذكي وحجز مواعيد وفق التأمين.'
+        : 'Bilingual, AI-powered clinic websites in Saudi Arabia — smart doctor search, insurance-aware booking, and patient triage.',
     },
   }
 }

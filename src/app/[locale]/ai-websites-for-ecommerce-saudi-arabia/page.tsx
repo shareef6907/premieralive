@@ -45,8 +45,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ? 'مواقع ذكاء اصطناعي للمتاجر الإلكترونية | بريمييرا لايف'
         : 'AI Websites for E-commerce in Saudi Arabia | Premiera Live',
       description: isArabic
-        ? 'متاجر إلكترونية ثنائية اللغة مدعومة بالذكاء الاصطناعي للمتاجر في السعودية.'
-        : 'Bilingual, AI-driven e-commerce websites for Saudi retailers.',
+        ? 'متاجر إلكترونية ثنائية اللغة مدعومة بالذكاء الاصطناعي للمتاجر في السعودية — بحث ذكي عن المنتجات ومساعد يجيب عن أسئلة العملاء.'
+        : 'Bilingual, AI-driven e-commerce websites for Saudi retailers — smart product search and an assistant that answers shopper questions.',
     },
   }
 }

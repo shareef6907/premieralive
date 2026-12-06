@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         : 'AI Websites for Real Estate in Saudi Arabia | Premiera Live',
       description: isArabic
         ? 'نبني مواقع عقارية ثنائية اللغة مدعومة بالذكاء الاصطناعي لشركات التطوير والوساطة في السعودية — بحث ذكي ووكلاء محادثة ومحتوى تلقائي.'
-        : 'We build bilingual, AI-powered real estate websites for developers and brokers in Saudi Arabia — intelligent search, chat assistants, and automated property content built in.',
+        : 'We build bilingual, AI-powered real estate websites for Saudi developers and brokers — smart search, chat assistants, and automated property content.',
       url: canonical,
       locale: isArabic ? 'ar_SA' : 'en_SA',
     },

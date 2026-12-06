@@ -45,8 +45,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ? 'مواقع ذكاء اصطناعي لموردي الجهات الحكومية | بريمييرا لايف'
         : 'AI Websites for Government Suppliers | Premiera Live',
       description: isArabic
-        ? 'مواقع ثنائية اللغة لموردي الجهات الحكومية والمقاولين في السعودية.'
-        : 'Bilingual websites for Saudi government suppliers and contractors.',
+        ? 'مواقع ثنائية اللغة لموردي الجهات الحكومية والمقاولين في السعودية — بيانات قدرات وأرشيف مشاريع ومعالجة استفسارات المناقصات.'
+        : 'Bilingual, AI-driven websites for Saudi government suppliers and contractors — capability data, project archives, and tender enquiries.',
     },
   }
 }

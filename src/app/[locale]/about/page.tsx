@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: isArabic ? 'عن بريمييرا لايف | شركة إنتاج أفلام في الخبر' : 'About Premiera Live | Film Production Company in Al Khobar',
     description: isArabic
-      ? 'تعمل بريمييرا لايف شركةَ إنتاج أفلام من مقرها في الخبر بالسعودية — تأسست على أكثر من 15 عامًا من خبرة الإنتاج في الخليج. أفلام ومواقع وتسويق، كل شيء داخليًا.'
+      ? 'تعمل بريمييرا لايف شركةَ إنتاج أفلام من مقرها في الخبر بالسعودية — بخبرة إنتاج تمتد لأكثر من خمسة عشر عامًا في الخليج. أفلام ومواقع وتسويق داخليًا.'
       : 'Premiera Live is a film production company in Al Khobar, Saudi Arabia — films, websites, and marketing, all built in-house.',
     alternates: {
       canonical,
