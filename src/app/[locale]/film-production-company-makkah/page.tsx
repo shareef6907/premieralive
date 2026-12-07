@@ -251,6 +251,7 @@ export default async function FilmProductionMakkahPage({ params }: Props) {
   const linkPillar = isArabic ? 'شركة إنتاج أفلام في السعودية' : 'film production company in Saudi Arabia'
   const linkJeddah = isArabic ? 'إنتاج الأفلام في جدة' : 'film production in Jeddah'
   const linkRiyadh = isArabic ? 'إنتاج الأفلام في الرياض' : 'film production in Riyadh'
+  const linkMadinah = isArabic ? 'إنتاج الأفلام في المدينة' : 'film production in Madinah'
 
   return (
     <>
@@ -555,6 +556,13 @@ export default async function FilmProductionMakkahPage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkRiyadh}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/film-production-company-madinah`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkMadinah}
           </Link>
         </div>
       </Section>
