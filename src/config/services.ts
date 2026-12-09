@@ -375,6 +375,18 @@ export const SERVICES: ServicePage[] = [
     ctaMessageEn: 'I\'d like to discuss event coverage for an upcoming event.',
     ctaMessageAr: 'أرغب في مناقشة تغطية فعالية قادمة.',
     relatedSlugs: ['multi-cam-live-streaming-saudi-arabia', 'corporate-video-production-saudi-arabia', 'commercial-film-production-saudi-arabia'],
+    relatedPagesHeadingEn: 'Related pages',
+    relatedPagesHeadingAr: 'صفحات ذات صلة',
+    relatedPagesEn: [
+      { label: 'Event coverage filming in Saudi Arabia', href: '/event-coverage-film-production-saudi-arabia', desc: 'The filming side of event coverage — planned camera positions, session records, and same-day highlight cuts.' },
+      { label: 'AI websites for hotels and hospitality', href: '/ai-websites-for-hotels-hospitality-saudi-arabia', desc: 'Bilingual hospitality sites with an assistant that answers booking questions and routes enquiries to the team.' },
+      { label: 'Film production company in Saudi Arabia', href: '/film-production-company-saudi-arabia', desc: 'The full production pillar — corporate films, commercials, and the cities our crews travel to across the Kingdom.' },
+    ],
+    relatedPagesAr: [
+      { label: 'تصوير تغطية الفعاليات في السعودية', href: '/event-coverage-film-production-saudi-arabia', desc: 'جانب التصوير في تغطية الفعاليات — مواضع كاميرات مخطط لها، وتوثيق الجلسات، ومقتطفات لأبرز اللقطات في اليوم نفسه.' },
+      { label: 'مواقع الذكاء الاصطناعي للفنادق والضيافة', href: '/ai-websites-for-hotels-hospitality-saudi-arabia', desc: 'مواقع ضيافة ثنائية اللغة يجيب فيها المساعد عن أسئلة الحجز ويوجه الاستفسارات إلى الفريق.' },
+      { label: 'شركة إنتاج أفلام في السعودية', href: '/film-production-company-saudi-arabia', desc: 'عمود الإنتاج الكامل — الأفلام المؤسسية والإعلانية والمدن التي يسافر إليها طاقمنا في أرجاء المملكة.' },
+    ],
   },
   {
     division: 'cinematic',
