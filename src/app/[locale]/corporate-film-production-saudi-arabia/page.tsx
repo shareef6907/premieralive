@@ -240,6 +240,7 @@ export default async function CorporateFilmProductionPage({ params }: Props) {
   const relatedLabel = isArabic ? 'ذات صلة:' : 'related:'
   const linkPillar = isArabic ? 'شركة إنتاج أفلام في السعودية' : 'film production company in Saudi Arabia'
   const linkCommercial = isArabic ? 'الأفلام الإعلانية' : 'commercial film production'
+  const linkTvCommercial = isArabic ? 'إنتاج الإعلانات التلفزيونية' : 'TV commercial production'
   const linkTraining = isArabic ? 'فيديوهات التدريب' : 'training video production'
   const linkPodcast = isArabic ? 'إنتاج البودكاست' : 'podcast production'
   const linkEvents = isArabic ? 'تغطية الفعاليات' : 'event coverage'
@@ -535,6 +536,13 @@ export default async function CorporateFilmProductionPage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkCommercial}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/tv-commercial-production-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkTvCommercial}
           </Link>
           <span style={{ color: 'var(--color-text-faint)' }}>·</span>
           <Link
