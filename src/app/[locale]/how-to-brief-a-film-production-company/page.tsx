@@ -278,6 +278,7 @@ export default async function BriefGuidePage({ params }: Props) {
   const linkCommercial = isArabic ? 'إنتاج الإعلانات التجارية' : 'commercial production'
   const linkTraining = isArabic ? 'إنتاج فيديوهات التدريب' : 'training video production'
   const linkDigital = isArabic ? 'بناء المواقع بالذكاء الاصطناعي' : 'AI website development'
+  const linkChoose = isArabic ? 'كيف تختار شركة إنتاج فيديو' : 'choose a video production company'
   const linkServices = isArabic ? 'كل خدمات الإنتاج' : 'all production services'
 
   return (
@@ -583,6 +584,13 @@ export default async function BriefGuidePage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkDigital}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/choose-video-production-company-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkChoose}
           </Link>
           <span style={{ color: 'var(--color-text-faint)' }}>·</span>
           <Link
