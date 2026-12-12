@@ -247,6 +247,7 @@ export default async function AIWebsitesIndustrialSuppliersPage({ params }: Prop
   const linkApps = isArabic ? 'تطوير التطبيقات' : 'app development'
   const linkIndustrial = isArabic ? 'أفلام السلامة والتدريب' : 'industrial and safety films'
   const linkCorporate = isArabic ? 'إنتاج الفيديو المؤسسي' : 'corporate video production'
+  const linkConstruction = isArabic ? 'مواقع الذكاء الاصطناعي للمقاولين' : 'AI websites for construction companies'
 
   return (
     <>
@@ -558,6 +559,13 @@ export default async function AIWebsitesIndustrialSuppliersPage({ params }: Prop
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkCorporate}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/ai-websites-for-construction-companies-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkConstruction}
           </Link>
         </div>
       </Section>

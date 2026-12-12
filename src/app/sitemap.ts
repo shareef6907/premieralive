@@ -98,6 +98,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // AI websites for schools and education — use-case landing under the digital pillar
     { url: `${BASE}/en/ai-websites-for-schools-education-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/ai-websites-for-schools-education-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
+    // AI websites for construction companies — use-case landing under the digital pillar
+    { url: `${BASE}/en/ai-websites-for-construction-companies-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
+    { url: `${BASE}/ar/ai-websites-for-construction-companies-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
     // How AI changes website projects — practical guide for Saudi clients
     { url: `${BASE}/en/how-ai-changes-website-projects`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/how-ai-changes-website-projects`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
