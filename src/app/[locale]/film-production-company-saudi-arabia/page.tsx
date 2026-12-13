@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         : 'Film Production Company in Saudi Arabia | Premiera Live',
       description: isArabic
         ? 'بريمييرا لايف شركة إنتاج أفلام وبث مباشر في الخبر. ننتج الأفلام التجارية وأفلام الشركات والوثائقيات والتصوير والبث متعدد الكاميرات في أنحاء السعودية.'
-        : 'Premiera Live is a film production company in Al Khobar offering live streaming, multi-camera broadcasts, commercial films, corporate videos, documentaries, photography, and animation across Saudi Arabia.',
+        : 'A film production company in Al Khobar — live streaming, multi-camera broadcasts, commercial films, corporate videos, and documentaries in Saudi Arabia.',
       url: canonical,
       locale: isArabic ? 'ar_SA' : 'en_SA',
     },
@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         : 'Film Production Company in Saudi Arabia | Premiera Live',
       description: isArabic
         ? 'بريمييرا لايف شركة إنتاج أفلام وبث مباشر في الخبر. ننتج الأفلام التجارية وأفلام الشركات والوثائقيات والتصوير والبث متعدد الكاميرات في أنحاء السعودية.'
-        : 'Premiera Live is a film production company in Al Khobar offering live streaming, multi-camera broadcasts, commercial films, corporate videos, documentaries, photography, and animation across Saudi Arabia.',
+        : 'A film production company in Al Khobar — live streaming, multi-camera broadcasts, commercial films, corporate videos, and documentaries in Saudi Arabia.',
     },
   }
 }
@@ -484,6 +484,13 @@ export default async function FilmProductionPage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {isArabic ? 'كيف تجهّز موقعك لتصوير فيلم' : 'prepare a film shoot location'}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/choose-video-production-company-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {isArabic ? 'كيف تختار شركة إنتاج فيديو' : 'choose a video production company'}
           </Link>
           <span style={{ color: 'var(--color-text-faint)' }}>·</span>
           <Link

@@ -223,7 +223,7 @@ export const SERVICES: ServicePage[] = [
     slug: 'animation-cgi-studio-saudi-arabia',
     shortName: 'animation-cgi',
     nameEn: 'Animation and CGI Studio in Saudi Arabia',
-    nameAr: 'استوديو الرسوم المتحركة والمؤثرات في السعودية',
+    nameAr: 'استوديو رسوم متحركة ومؤثرات في السعودية',
     heroImage: SB + 'animation-cgi.jpg',
     valuePropEn: 'Animation and CGI work that makes the unshootable look real — for product visualisation, explainers, idents, and commercial content that needs to stand out.',
     metaDescriptionEn: 'Animation and CGI studio in Saudi Arabia. We create product visualisation, explainers, idents, and commercial animation that has to stand out.',
