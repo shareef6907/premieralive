@@ -206,13 +206,13 @@ export default async function FilmProductionTabukPage({ params }: Props) {
       qEn: 'How do you plan a shoot around the north-west weather?',
       aEn: 'Winter rain in the north-west can end an exterior day without warning, so we design the running order so that the weather is a contingency rather than a failure. In practice that means identifying the exteriors that have to happen on a given morning, holding the interiors for the middle of the day, and keeping a second set of locations that work in the rain. We agree the plan with you in advance so the day does not depend on a forecast being right.',
       qAr: 'كيف تخططون للتصوير في ضوء طقس الشمال الغربي؟',
-      aAr: 'مطر الشتاء في الشمال الغربي قد ينهي يومًا خارجيًا دون إنذار، فنصمم ترتيب اليوم بحيث يكون الطقس contingency لا فشلًا. ومن ذلك عمليًا: تحديد اللقطات الخارجية التي يجب أن تتم في صباح معيّن، وتخصيص الداخل لمنتصف اليوم، والاحتفاظ بموقع بديل يناسب وقت المطر. ونتفق معك على هذه الخطة مسبقًا حتى لا يعتمد اليوم على صحة التوقعات.',
+      aAr: 'مطر الشتاء في الشمال الغربي قد ينهي يومًا خارجيًا دون إنذار، فنصمم ترتيب اليوم بحيث يكون الطقس احتمالًا مُدارًا لا فشلًا. ومن ذلك عمليًا: تحديد اللقطات الخارجية التي يجب أن تتم في صباح معيّن، وتخصيص الداخل لمنتصف اليوم، والاحتفاظ بموقع بديل يناسب وقت المطر. ونتفق معك على هذه الخطة مسبقًا حتى لا يعتمد اليوم على صحة التوقعات.',
     },
     {
       qEn: 'Can you film an agricultural operation or a packing facility properly?',
       aEn: 'Yes, and it is work we do rather than something we improvise on the day. We plan the sequence with your agronomy or production team beforehand, film at working speed, and keep the equipment light enough to move around a live line without stopping it. If the film has to be used to show a standard to a buyer, every claim in it has to be one your team would put their name to.',
       qAr: 'هل تصوّرون عملية زراعية أو مرفق تغليف كما يجب؟',
-      aAr: 'نعم، وهذا عمل نمارسه لا شيء improvise فيه يوم التصوير. نخطط التسلسل مع فريق الزراعة أو الإنتاج عندك مسبقًا، ونصوّر بسرعة العمل، ونُبقي المعدات خفيفة بما يكفي لتتحرك حول خط قائم دون إيقافه. وإذا كان الفيلم سيُستخدم لعرض مقيار على مشترٍ، فيجب أن يكون كل ادعاء فيه قابلًا للتوقيع عليه من فريقك.',
+      aAr: 'نعم، وهذا عمل نمارسه لا نبتكره أمام الكاميرا في يوم التصوير. نخطط التسلسل مع فريق الزراعة أو الإنتاج عندك مسبقًا، ونصوّر بسرعة العمل، ونُبقي المعدات خفيفة بما يكفي لتتحرك حول خط قائم دون إيقافه. وإذا كان الفيلم سيُستخدم لعرض مقيار على مشترٍ، فيجب أن يكون كل ادعاء فيه قابلًا للتوقيع عليه من فريقك.',
     },
     {
       qEn: 'Do you cover the NEOM area and the wider north-west corridor?',
