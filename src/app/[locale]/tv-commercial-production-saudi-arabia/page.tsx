@@ -240,6 +240,7 @@ export default async function TvCommercialProductionPage({ params }: Props): Pro
   const linkAnimation = isArabic ? 'الرسوم المتحركة والمؤثرات' : 'animation and CGI'
   const linkDammam = isArabic ? 'إنتاج الأفلام في الدمام' : 'film production in Dammam'
   const linkBrief = isArabic ? 'كيف تكتب بريف إنتاج فيلم' : 'how to brief a production company'
+  const linkPodcast = isArabic ? 'إنتاج البودكاست' : 'podcast production'
 
   return (
     <>
@@ -565,6 +566,13 @@ export default async function TvCommercialProductionPage({ params }: Props): Pro
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkBrief}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/podcast-production-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkPodcast}
           </Link>
         </div>
       </Section>
