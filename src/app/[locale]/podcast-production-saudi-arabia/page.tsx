@@ -21,13 +21,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const isArabic = locale === 'ar'
   const canonical = `${DOMAIN}/${locale}/${PATH_EN}`
 
+  // One title and one description shared by <title>, Open Graph and Twitter so the
+  // page never sends Google three different strings for the same URL.
+  const title = isArabic
+    ? 'إنتاج البودكاست في السعودية | بريمييرا لايف'
+    : 'Podcast Production Saudi Arabia | Premiera Live'
+  const description = isArabic
+    ? 'إنتاج بودكاست في السعودية باستوديو متنقل في موقعك: أربع كاميرات سينمائية، وحلقات شهر كامل في يوم تصوير واحد، ومقاطع قصيرة للنشر.'
+    : 'Podcast production in Saudi Arabia with a mobile studio on your location: 4 cinematic cameras, a month of episodes filmed in one day, and social clips.'
+
   return {
-    title: isArabic
-      ? 'إنتاج البودكاست في السعودية | بريمييرا لايف'
-      : 'Podcast Production in Saudi Arabia | Premiera Live',
-    description: isArabic
-      ? 'ننتج البودكاست في السعودية — استوديو متنقل في موقعك بأربع كاميرات سينمائية، وحلقات شهر كامل في يوم تصوير واحد، مع مونتاج ومقاطع قصيرة خلال أسبوع.'
-      : 'Podcast production in Saudi Arabia — a mobile studio on your location with 4 cinematic cameras. A month of episodes filmed in one day.',
+    title,
+    description,
     alternates: {
       canonical,
       languages: {
@@ -37,23 +42,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     openGraph: {
-      title: isArabic
-        ? 'إنتاج البودكاست في السعودية | بريمييرا لايف'
-        : 'Podcast Production in Saudi Arabia | Premiera Live',
-      description: isArabic
-        ? 'ننتج البودكاست في السعودية — استوديو متنقل في موقعك بأربع كاميرات سينمائية، وحلقات شهر كامل في يوم تصوير واحد.'
-        : 'Podcast production in Saudi Arabia — a mobile studio on your location with 4 cinematic cameras. A month of episodes filmed in one day.',
+      title,
+      description,
       url: canonical,
       locale: isArabic ? 'ar_SA' : 'en_SA',
     },
     twitter: {
       card: 'summary_large_image',
-      title: isArabic
-        ? 'إنتاج البودكاست في السعودية | بريمييرا لايف'
-        : 'Podcast Production in Saudi Arabia | Premiera Live',
-      description: isArabic
-        ? 'ننتج البودكاست في السعودية بأربع كاميرات سينمائية — استوديو متنقل في موقعك، وحلقات شهر كامل في يوم تصوير واحد.'
-        : 'A mobile podcast studio on your location with 4 cinematic cameras — a month of episodes filmed in one day.',
+      title,
+      description,
     },
     robots: { index: true, follow: true },
   }
@@ -97,6 +94,7 @@ const EN = {
     { time: '7 days', label: 'Edited episodes and social clips delivered' },
   ],
 
+  setupHeading: 'Three setups, depending on the shape of your show',
   setup1Title: 'Host and guest',
   setup1Body: 'Three cameras. A single on each speaker plus a wide holding both — cut clean, never a static frame.',
   setup2Title: 'Flagship show',
@@ -119,6 +117,10 @@ const EN = {
     { q: 'What do we need to prepare before the shoot day?', a: 'Very little. Clear the room of loose furniture, book a window of about seven hours, confirm your guest list and order of episodes, and make sure the room can be kept quiet for the session. We handle lighting, sound treatment, camera placement, and recording.' },
     { q: 'Can you record a remote guest over the internet?', a: 'Yes. A remote guest can join the session with their own microphone and camera, and we record that feed into the edit alongside the in-room speakers so the finished episode looks like one room.' },
     { q: 'Do you produce the thumbnails and show notes?', a: 'Yes. The episode edit, the vertical clip cuts, the thumbnail, and the show notes are produced as one package so the episode and the social material that promotes it stay consistent.' },
+    { q: 'What do you need from us on the shoot day?', a: 'A room you can keep quiet, a clear window of roughly seven hours, and a confirmed list of guests with the order of episodes. We handle lighting, sound treatment, camera placement, and recording. If a guest is remote, we connect their feed and record it into the same edit.' },
+    { q: 'What is the difference between the setups?', a: 'The standard setup covers a host and a guest with a camera on each speaker and a wide holding both. The flagship setup adds a roaming angle for detail and reaction, and the signature setup goes wider for panels and live audiences. We choose the setup with you after we know the shape of your show.' },
+    { q: 'Can we use the same footage for other content?', a: 'Yes, and that is usually the point of filming multi-camera. The same session gives you the episode edit, vertical clips for social, still frames for a website or a newsletter, and footage for a brand film. We plan the shoot so those cuts come out of one day rather than three separate bookings.' },
+    { q: 'Do you record podcasts in Arabic and English?', a: 'Yes. Recording, editing, subtitling, and clip cutting are produced in Arabic and English, and a show that mixes both is recorded and edited the way you actually host it rather than translated after the fact.' },
   ],
 
   contactHeading: "Let's talk.",
@@ -132,6 +134,10 @@ const EN = {
   linkMultiCam: 'multi-cam live streaming',
   linkEvent: 'event coverage',
   linkPhotography: 'professional photography',
+  linkFilmPillar: 'film production company in Saudi Arabia',
+  linkCorporate: 'corporate film production',
+  linkEventCoverage: 'event coverage filming',
+  linkDigital: 'AI websites and software',
 }
 
 const AR = {
@@ -169,6 +175,7 @@ const AR = {
     { time: 'خلال 7 أيام', label: 'تسليم الحلقات المونتَجة والمقاطع القصيرة' },
   ],
 
+  setupHeading: 'ثلاثة إعدادات حسب شكل برنامجك',
   setup1Title: 'مضيف وضيف',
   setup1Body: 'ثلاث كاميرات. كاميرا لكل متحدث وكاميرا واسعة تجمعهما — مونتاج نظيف بلا لقطة ثابتة.',
   setup2Title: 'البرنامج الأساسي',
@@ -191,6 +198,10 @@ const AR = {
     { q: 'ما الذي نجهّزه قبل يوم التصوير؟', a: 'القليل. أخلِ الغرفة من الأثاث المتنقل، واحجز يومًا كاملًا للتصوير، وأكّد قائمة ضيوفك وترتيب الحلقات، وتأكد أن المكان يمكن إبقاؤه هادئًا أثناء التسجيل. نحن نتولى الإضاءة ومعالجة الصوت وتوزيع الكاميرات والتسجيل.' },
     { q: 'هل يمكنكم تسجيل ضيف عن بُعد عبر الإنترنت؟', a: 'نعم. يمكن للضيف البعيد أن ينضم إلى الجلسة بميكروفونه وكاميرته، وندمج صوته وصورته في المونتاج مع المتحدثين الحاضرين، فيبدو الحلقة النهائية كأنها صُورت في غرفة واحدة.' },
     { q: 'هل تنتجون الصورة المصغّرة ونص الحلقة؟', a: 'نعم. ننتج مونتاج الحلقة ومقاطعها العمودية وصورتها المصغّرة ونص الحلقة في حزمة واحدة، فتتوافق الحلقة مع المحتوى الاجتماعي الذي يروّج لها.' },
+    { q: 'ماذا تحتاجون منا في يوم التصوير؟', a: 'غرفة هادئة يمكن إبقاؤها كذلك، ومدة واضحة تقارب سبع ساعات، وقائمة ضيوف مؤكَّدة مع ترتيب الحلقات. نحن نتولى الإضاءة ومعالجة الصوت وتوزيع الكاميرات والتسجيل. وإذا كان أحد الضيوف عن بُعد، نوصل بثه ونسجله ضمن المونتاج نفسه.' },
+    { q: 'ما الفرق بين الإعدادات الثلاثة؟', a: 'يغطي الإعداد القياسي مضيفًا وضيفًا بكاميرا لكل متحدث وكاميرا واسعة تجمعهما. ويضيف الإعداد الأساسي زاوية متحركة لالتقاط التفاصيل وردود الفعل، أما الإعداد المميز فيذهب أبعد ليشمل الحلقات الحوارية والجمهور المباشر. ونختار الإعداد معك بعد أن نعرف شكل برامجك.' },
+    { q: 'هل يمكننا الاستفادة من المواد نفسها في محتوى آخر؟', a: 'نعم، وهذا هو مقصد التصوير متعدد الكاميرات في الغالب. فالجلسة نفسها تمنحك مونتاج الحلقة، ومقاطع عمودية للنشر، ولقطات ثابتة لموقع أو نشرة بريدية، وموادًا لفيلم تعريفي. ونخطط ليوم التصوير بحيث تخرج هذه النسخ من يوم واحد بدل ثلاثة مواعيد منفصلة.' },
+    { q: 'هل تسجلون البودكاست بالعربية والإنجليزية؟', a: 'نعم. التسجيل والمونتاج والترجمة والمقاطع القصيرة تُنتج بالعربية والإنجليزية، والبرنامج الذي يمزج بين اللغتين يُسجَّل ويُنتج بالطريقة التي تستضيف بها فعليًا، لا بترجمة لاحقة.' },
   ],
 
   contactHeading: 'لنتحدث.',
@@ -203,6 +214,10 @@ const AR = {
   linkMultiCam: 'البث المباشر متعدد الكاميرات',
   linkEvent: 'تغطية الفعاليات',
   linkPhotography: 'التصوير الاحترافي',
+  linkFilmPillar: 'شركة إنتاج أفلام في السعودية',
+  linkCorporate: 'إنتاج أفلام الشركات',
+  linkEventCoverage: 'تصوير تغطية الفعاليات',
+  linkDigital: 'مواقع الذكاء الاصطناعي والبرمجيات',
 }
 
 // ----------------------------------------------------------------
@@ -265,8 +280,8 @@ export default async function PodcastProductionPage({ params }: Props) {
             serviceType: 'Podcast Production',
             name: isArabic ? 'إنتاج البودكاست | بريمييرا لايف' : 'Podcast Production | Premiera Live',
             description: isArabic
-              ? 'ننتج البودكاست في السعودية — استوديو متنقل في موقعك بأربع كاميرات سينمائية.'
-              : 'Podcast production in Saudi Arabia — a mobile studio on your location with 4 cinematic cameras.',
+              ? 'إنتاج بودكاست في السعودية باستوديو متنقل في موقعك: أربع كاميرات سينمائية، وحلقات شهر كامل في يوم تصوير واحد، ومقاطع قصيرة للنشر.'
+              : 'Podcast production in Saudi Arabia with a mobile studio on your location: 4 cinematic cameras, a month of episodes filmed in one day, and social clips.',
             provider: {
               '@type': 'Organization',
               name: isArabic ? 'بريمييرا لايف' : 'Premiera Live',
@@ -467,7 +482,7 @@ export default async function PodcastProductionPage({ params }: Props) {
 
       {/* ─── THE PROBLEM ─── */}
       <Section>
-        <p style={{
+        <h2 style={{
           fontFamily: 'var(--font-display)',
           fontSize: 'clamp(1.75rem, 4vw, 3rem)',
           color: 'var(--color-text)',
@@ -476,7 +491,7 @@ export default async function PodcastProductionPage({ params }: Props) {
           maxWidth: '24ch',
         }}>
           {t.problemHeading}
-        </p>
+        </h2>
         <p style={{
           fontFamily: 'var(--font-body)',
           fontSize: 'var(--body)',
@@ -490,7 +505,7 @@ export default async function PodcastProductionPage({ params }: Props) {
 
       {/* ─── THE CLIPS ARGUMENT ─── */}
       <Section elevated>
-        <p style={{
+        <h2 style={{
           fontFamily: 'var(--font-display)',
           fontSize: 'clamp(1.75rem, 4vw, 3rem)',
           color: 'var(--color-text)',
@@ -498,7 +513,7 @@ export default async function PodcastProductionPage({ params }: Props) {
           marginBottom: '1.5rem',
         }}>
           {t.clipsHeading}
-        </p>
+        </h2>
         <p style={{
           fontFamily: 'var(--font-body)',
           fontSize: 'var(--body)',
@@ -580,7 +595,7 @@ export default async function PodcastProductionPage({ params }: Props) {
 
       {/* ─── THE MOBILE STUDIO ─── */}
       <Section>
-        <p style={{
+        <h2 style={{
           fontFamily: 'var(--font-display)',
           fontSize: 'clamp(1.75rem, 4vw, 3rem)',
           color: 'var(--color-text)',
@@ -588,7 +603,7 @@ export default async function PodcastProductionPage({ params }: Props) {
           marginBottom: '1.5rem',
         }}>
           {t.studioHeading}
-        </p>
+        </h2>
         <p style={{
           fontFamily: 'var(--font-body)',
           fontSize: 'var(--body)',
@@ -612,7 +627,7 @@ export default async function PodcastProductionPage({ params }: Props) {
 
       {/* ─── SHOOT DAY ─── */}
       <Section elevated>
-        <p style={{
+        <h2 style={{
           fontFamily: 'var(--font-body)',
           fontSize: 'var(--eyebrow)',
           letterSpacing: '0.2em',
@@ -621,7 +636,7 @@ export default async function PodcastProductionPage({ params }: Props) {
           marginBottom: '2.5rem',
         }}>
           {t.shootHeading}
-        </p>
+        </h2>
 
         <div style={{
           display: 'flex',
@@ -666,6 +681,15 @@ export default async function PodcastProductionPage({ params }: Props) {
 
       {/* ─── SETUPS ─── */}
       <Section>
+        <h2 style={{
+          fontFamily: 'var(--font-display)',
+          fontSize: 'clamp(1.75rem, 4vw, 3rem)',
+          color: 'var(--color-text)',
+          lineHeight: 1.2,
+          marginBottom: '2.5rem',
+        }}>
+          {t.setupHeading}
+        </h2>
         <div style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
@@ -682,7 +706,7 @@ export default async function PodcastProductionPage({ params }: Props) {
               border: '1px solid var(--color-card-border)',
               borderRadius: 'var(--radius)',
             }}>
-              <p style={{
+              <h3 style={{
                 fontFamily: 'var(--font-display)',
                 fontSize: 'clamp(1.25rem, 2.5vw, 1.75rem)',
                 color: 'var(--color-text)',
@@ -691,7 +715,7 @@ export default async function PodcastProductionPage({ params }: Props) {
                 lineHeight: 1.2,
               }}>
                 {card.title}
-              </p>
+              </h3>
               <p style={{
                 fontFamily: 'var(--font-body)',
                 fontSize: 'var(--body-sm)',
@@ -707,7 +731,7 @@ export default async function PodcastProductionPage({ params }: Props) {
 
       {/* ─── WHERE WE WORK ─── */}
       <Section elevated>
-        <p style={{
+        <h2 style={{
           fontFamily: 'var(--font-body)',
           fontWeight: 500,
           fontSize: 'var(--eyebrow)',
@@ -717,7 +741,7 @@ export default async function PodcastProductionPage({ params }: Props) {
           marginBottom: '1.5rem',
         }}>
           {t.whereHeading}
-        </p>
+        </h2>
         <p style={{
           fontFamily: 'var(--font-body)',
           fontSize: 'var(--body)',
@@ -769,12 +793,40 @@ export default async function PodcastProductionPage({ params }: Props) {
           >
             {t.linkPhotography}
           </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/film-production-company-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {t.linkFilmPillar}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/corporate-film-production-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {t.linkCorporate}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/event-coverage-film-production-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {t.linkEventCoverage}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/digital`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {t.linkDigital}
+          </Link>
         </div>
       </Section>
 
       {/* ─── FAQ ─── */}
       <Section>
-        <p style={{
+        <h2 style={{
           fontFamily: 'var(--font-body)',
           fontWeight: 500,
           fontSize: 'var(--eyebrow)',
@@ -784,7 +836,7 @@ export default async function PodcastProductionPage({ params }: Props) {
           marginBottom: '3rem',
         }}>
           FAQ
-        </p>
+        </h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', maxWidth: '720px' }}>
           {t.faq.map((item, i) => (
             <details key={i} style={{
