@@ -65,6 +65,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // TV commercial production — service-angle landing under the film production pillar
     { url: `${BASE}/en/tv-commercial-production-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/tv-commercial-production-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
+    // Live event broadcast production — service-angle landing under the film production pillar
+    { url: `${BASE}/en/live-event-broadcast-production-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
+    { url: `${BASE}/ar/live-event-broadcast-production-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
     // How to brief a film production company — practical guide for Saudi clients
     { url: `${BASE}/en/how-to-brief-a-film-production-company`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/how-to-brief-a-film-production-company`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },

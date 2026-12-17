@@ -235,6 +235,7 @@ export default async function EventCoverageFilmProductionPage({ params }: Props)
   const linkPillar = isArabic ? 'شركة إنتاج أفلام في السعودية' : 'film production company in Saudi Arabia'
   const linkEventService = isArabic ? 'خدمات تغطية الفعاليات' : 'event coverage services'
   const linkLive = isArabic ? 'البث المباشر متعدد الكاميرات' : 'multi-cam live streaming'
+  const linkBroadcast = isArabic ? 'إنتاج البث المباشر للفعاليات' : 'live event broadcast production'
   const linkCorporate = isArabic ? 'إنتاج الأفلام المؤسسية' : 'corporate film production'
   const linkCommercial = isArabic ? 'الأفلام الإعلانية' : 'commercial film production'
   const linkPodcast = isArabic ? 'إنتاج البودكاست' : 'podcast production'
@@ -537,6 +538,13 @@ export default async function EventCoverageFilmProductionPage({ params }: Props)
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkLive}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/live-event-broadcast-production-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkBroadcast}
           </Link>
           <span style={{ color: 'var(--color-text-faint)' }}>·</span>
           <Link
