@@ -527,6 +527,13 @@ export default async function FilmProductionPage({ params }: Props) {
           >
             {isArabic ? 'تصوير تغطية الفعاليات' : 'event coverage filming'}
           </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/live-event-broadcast-production-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {isArabic ? 'إنتاج البث المباشر للفعاليات' : 'live event broadcast production'}
+          </Link>
         </div>
       </Section>
 
