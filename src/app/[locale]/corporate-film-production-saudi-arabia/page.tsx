@@ -246,6 +246,7 @@ export default async function CorporateFilmProductionPage({ params }: Props) {
   const linkEvents = isArabic ? 'تغطية الفعاليات' : 'event coverage'
   const linkPhotography = isArabic ? 'التصوير الاحترافي' : 'professional photography'
   const linkJubail = isArabic ? 'إنتاج الأفلام في الجبيل' : 'film production in Jubail'
+  const linkScript = isArabic ? 'كيف تكتب سيناريو فيديو' : 'how to write a video script'
 
   return (
     <>
@@ -571,6 +572,13 @@ export default async function CorporateFilmProductionPage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkPhotography}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/how-to-write-a-video-script`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkScript}
           </Link>
           <span style={{ color: 'var(--color-text-faint)' }}>·</span>
           <Link

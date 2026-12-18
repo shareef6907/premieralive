@@ -487,6 +487,13 @@ export default async function FilmProductionPage({ params }: Props) {
           </Link>
           <span style={{ color: 'var(--color-text-faint)' }}>·</span>
           <Link
+            href={`/${locale}/how-to-write-a-video-script`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {isArabic ? 'كيف تكتب سيناريو فيديو' : 'how to write a video script'}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
             href={`/${locale}/prepare-location-for-film-shoot`}
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
