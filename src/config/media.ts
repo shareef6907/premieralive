@@ -101,6 +101,11 @@ export const BRAND_FILMS: { src: string; title: string; poster?: string; titleAr
 
 export const SHORTS: { src: string; title: string; poster?: string }[] = [
   {
+    src: `${M}/work/InsuranceProduct-1080p.mp4`,
+    title: 'Insurance Product',
+    poster: `${M}/work/InsuranceProduct-poster.jpg`,
+  },
+  {
     src: `${M}/work/EmaadGrad-1080p.mp4`,
     title: 'Emaad Graduation',
     poster: `${M}/work/EmaadGrad-poster.jpg`,
