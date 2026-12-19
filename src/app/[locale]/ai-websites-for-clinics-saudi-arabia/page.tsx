@@ -259,6 +259,7 @@ export default async function AIWebsitesClinicsPage({ params }: Props) {
   const linkApps = isArabic ? 'تطوير التطبيقات' : 'app development'
   const linkPlatforms = isArabic ? 'بناء منصات الأعمال' : 'business platform development'
   const linkRealEstate = isArabic ? 'مواقع ذكاء اصطناعي للعقار' : 'AI websites for real estate'
+  const linkInsurance = isArabic ? 'مواقع الذكاء الاصطناعي لشركات التأمين' : 'AI websites for insurance companies'
 
   return (
     <>
@@ -570,6 +571,13 @@ export default async function AIWebsitesClinicsPage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkRealEstate}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/ai-websites-for-insurance-companies-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkInsurance}
           </Link>
         </div>
       </Section>
