@@ -116,6 +116,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // AI websites for insurance companies and brokers — use-case landing under the digital pillar
     { url: `${BASE}/en/ai-websites-for-insurance-companies-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/ai-websites-for-insurance-companies-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
+    // AI websites for recruitment agencies and staffing firms — use-case landing under the digital pillar
+    { url: `${BASE}/en/ai-websites-for-recruitment-agencies-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
+    { url: `${BASE}/ar/ai-websites-for-recruitment-agencies-saudi-arabia`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
     // How AI changes website projects — practical guide for Saudi clients
     { url: `${BASE}/en/how-ai-changes-website-projects`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/how-ai-changes-website-projects`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },

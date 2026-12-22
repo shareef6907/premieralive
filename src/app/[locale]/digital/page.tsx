@@ -315,6 +315,11 @@ export default async function DigitalPage({
               {isArabic ? 'مواقع الذكاء الاصطناعي لشركات التأمين' : 'AI websites for insurance companies'}
             </RelatedServiceLink>
             <RelatedServiceLink
+              href={`/${urlLocale}/ai-websites-for-recruitment-agencies-saudi-arabia`}
+            >
+              {isArabic ? 'مواقع الذكاء الاصطناعي لشركات التوظيف' : 'AI websites for recruitment agencies'}
+            </RelatedServiceLink>
+            <RelatedServiceLink
               href={`/${urlLocale}/ai-websites-for-riyadh`}
             >
               {isArabic ? 'مواقع الذكاء الاصطناعي للرياض' : 'AI websites for Riyadh'}
