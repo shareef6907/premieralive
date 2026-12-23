@@ -264,6 +264,7 @@ export default async function AIWebsitesLawFirmsPage({ params }: Props) {
   const linkApps = isArabic ? 'تطوير التطبيقات' : 'app development'
   const linkEvents = isArabic ? 'تغطية الفعاليات' : 'event coverage'
   const linkPhotography = isArabic ? 'التصوير الاحترافي' : 'professional photography'
+  const linkAccounting = isArabic ? 'مواقع الذكاء الاصطناعي لشركات المحاسبة' : 'AI websites for accounting firms'
 
   return (
     <>
@@ -575,6 +576,13 @@ export default async function AIWebsitesLawFirmsPage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkPhotography}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/ai-websites-for-accounting-firms-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkAccounting}
           </Link>
         </div>
       </Section>
