@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ? 'مواقع الذكاء الاصطناعي لشركات المحاسبة | بريمييرا لايف'
       : 'AI Websites for Accounting Firms | Premiera Live',
     description: isArabic
-      ? 'مواقع ثنائية اللغة لشركات المحاسبة والاستشارات المالية في السعودية — طلب المستندات ومتابعة المهام ومعرفة المواعيد النظامية.'
+      ? 'نبني مواقع ثنائية اللغة لشركات المحاسبة في السعودية — بوابة عملاء تتابع المستندات والإقرارات، ومساعد يجيب عن أسئلة المكتب دون توزيع.'
       : 'Bilingual AI websites for Saudi accounting and financial advisory firms — document requests, client portals, and deadline-aware enquiry flows.',
     alternates: {
       canonical,
@@ -72,16 +72,16 @@ export default async function AIWebsitesAccountingPage({ params }: Props) {
   const heroAr =
     'تبني بريمييرا لايف مواقع ثنائية اللغة مدعومة بالذكاء الاصطناعي لشركات المحاسبة ومكاتب الاستشارات المالية العاملة في أنحاء السعودية. هذا نوع مختلف من المشتري عن ذلك الذي يُبنى له موقع المعرض. فالمشتري المحتمل لا يسأل إن كان مكتبكم يبدو ذا مصداقية، بل يسأل إن كنتم قادرين على إدارة سجلاته المحاسبية، وإن كنتم تفهمون النظام الذي يقع فيه نشاطه التجاري، وإن كان الالتزام سيبقى في وضع سليم عند الموعد التالي. يعني ذلك أن الموقع يجب أن يشرح ما تفعلونه فعلًا، بعبارات يستطيع صاحب النشاط تقديرها، وأن يسمح للعميل بتسليم المستندات دون سلسلة مراسلات. نحن نصمم هذه المواقع ونبنيها بأنفسنا — هيكل الخدمات ومسار طلب المستندات وبوابة العملاء والمساعد الذي يراعي المواعيد النظامية — مع محتوى يُبقي هذه الصفحات في مراتب البحث في كل مدينة تبحث فيها الشركات السعودية عن محاسب. قاعدتنا في الخبر، ويعمل فريق الهندسة مع عملاء في أنحاء المملكة.'
 
-  const whyHeadingEn = 'Why an accounting firm website has to answer operational questions'
-  const whyHeadingAr = 'لماذا يجب أن يجيب موقع شركة المحاسبة عن أسئلة تشغيلية'
+  const whyHeadingEn = 'Why an accounting firm website has to do more than list services'
+  const whyHeadingAr = 'لماذا يجب أن يفعل موقع شركة المحاسبة أكثر من قائمة الخدمات'
 
   const whyEn =
     'Most accounting firm websites in Saudi Arabia are a services list, a phone number, and a generic claim about accuracy and compliance. That format works while the firm is chosen by a referral from another business owner. It stops working the moment the prospect is comparing firms on capability rather than on trust alone, and it stops working entirely when a prospect is searching for a specific capability — corporate tax and zakat filings, VAT returns and adjustments, bookkeeping for a particular sector, audit support, payroll and end-of-service benefits, or restructuring and advisory work. Those searches are specific, they are typed in Arabic and English, and the firms that answer them with a page of their own outrank the firms that do not. The second thing a firm website has to do is accept work. Document collection is the first point of friction in an engagement, and in most practices it runs over email attachments and shared drives with no visibility of what is outstanding. A structured request flow changes that: the client sees a list of what the engagement needs, uploads against each item, and the firm sees the same list from its side, in both languages, without anyone asking which of four file names is the right one. The third is continuity. Accounting work is recurring and deadline-bound — monthly closings, quarterly returns, annual filings — and the client experience of a firm is often just the experience of being chased for information before a due date. A site with a client portal and an assistant that answers the recurring questions — what is outstanding, which documents do you still need, what is the status of my return — turns that chase into a status check, and the firm keeps a record of what it asked for and when. AI earns its place here in a specific way: it turns the firm\'s own procedures and document checklist into the thing the site runs on, so a new engagement starts from a structured intake rather than from a blank email, and it handles the bilingual repetition that makes a Saudi practice hard to scale — the same explanation given to an Arabic-speaking owner and an English-speaking finance director, on the same date, without the firm writing it twice.'
   const whyAr =
     'معظم مواقع شركات المحاسبة في السعودية قائمة بالخدمات ورقم هاتف وادعاء عام عن الدقة والامتثال. يعمل هذا الشكل ما دام اختيار المكتب يتم بتوصية من صاحب نشاط آخر. ويتوقف عن العمل لحظة وصول عميل محتمل يقارن المكاتب على القدرة لا على الثقة وحدها، ويتوقف كليًا حين يبحث عن قدرة بعينها — ملفات الضريبة والزكاة، وإقرارات ضريبة القيمة المضافة والتسويات، والمحاسبة لقطاع معين، ودعم التدقيق، ومسير الرواتب ومزايا نهاية الخدمة، أو أعمال إعادة الهيكلة والاستشارات. هذه عمليات بحث محددة، تُكتب بالعربية والإنجليزية، والمكاتب التي تجيب عنها بصفحة خاصة تتصدر المكاتب التي لا تجيب. والأمر الثاني الذي يجب أن يؤديه موقع المكتب هو استقبال العمل. جمع المستندات هو أول نقطة احتكاك في أي ارتباط، وفي معظم المكاتب يجري عبر مرفقات البريد والمجلدات المشتركة دون أي معرفة بما هو متبقٍ. مسار الطلب المنظّم يغيّر ذلك: يرى العميل قائمة بما يحتاجه الارتباط، ويرفع مقابل كل بند، ويرى المكتب القائمة نفسها من جهته، باللغتين، دون أن يسأل أحد أي ملف من أربعة هو الصحيح. والأمر الثالث هو الاستمرارية. العمل المحاسبي متكرر ومرتبط بمواعيد نظامية — الإقفال الشهري والإقرارات الربعية والإقرارات السنوية — وتكون تجربة العميل غالبًا مجرد تجربة المطاردة على المعلومات قبل موعد استحقاق. موقع فيه بوابة عميل ومساعد يجيب عن الأسئلة المتكررة — ما المتبقي، وأي المستندات ما زالت ناقصة، وأين حالة إقراري — يحوّل المطاردة إلى استفسار عن الحالة، ويحتفظ المكتب بسجل لما طلبه ومتى. يجد الذكاء الاصطناعي مكانه هنا بصيغة محددة: يحوّل إجراءات المكتب وقائمة مستنداته إلى الأساس الذي يعمل عليه الموقع، فيبدأ أي ارتباط جديد من استقبال منظّم لا من رسالة فارغة، ويتولى التكرار ثنائي اللغة الذي يصعّب على المكتب السعودي التوسع فيه — الشرح نفسه إلى صاحب نشاط يتحدث العربية وشرحه إلى مدير مالي يتحدث الإنجليزية، في اليوم نفسه، دون أن يكتبه المكتب مرتين.'
 
-  const capabilitiesHeadingEn = 'What we build into the site'
-  const capabilitiesHeadingAr = 'ماذا نُدمج في الموقع'
+  const capabilitiesHeadingEn = 'What we build into the site for a Saudi accounting practice'
+  const capabilitiesHeadingAr = 'ماذا نبنيه في الموقع لمكتب محاسبة سعودي'
 
   const capabilitiesEn = [
     {
@@ -205,7 +205,7 @@ export default async function AIWebsitesAccountingPage({ params }: Props) {
     {
       qEn: 'Is this the same as a normal accounting firm website with a services page?',
       aEn: 'No. A services page tells a visitor what the firm offers. This one is structured around what a client actually has to do — hand over documents, see what is outstanding, check the status of a filing, understand what a service covers before committing. The service pages carry the capability detail, and the intake flow, portal, and assistant carry the recurring work that follows.',
-      qAr: 'هل هذا сайт كصفحة الخدمات الاعتيادية لشركة محاسبة؟',
+      qAr: 'هل هذا موقع كصفحة الخدمات الاعتيادية لشركة محاسبة؟',
       aAr: 'لا. صفحة الخدمات تخبر الزائر بما يقدمه المكتب. أما هذا فمبني حول ما على العميل فعلًا — تسليم المستندات ومعرفة المتبقي والاستفسار عن حالة إقرار وفهم ما يغطيته الخدمة قبل الالتزام. تحمل صفحات الخدمات تفصيل القدرات، ويتولى مسار الاستقبال والبوابة والمساعد العمل المتكرر الذي يتبع ذلك.',
     },
     {
@@ -232,6 +232,18 @@ export default async function AIWebsitesAccountingPage({ params }: Props) {
       qAr: 'كم يستغرق بناء كهذا؟',
       aAr: 'يعتمد على عدد خطوط الخدمات التي يغطيها الموقع وعلى مدى كتابة قوائم التحقق لكل ارتباط مسبقًا. المكتب الذي لديه قوائم واضحة ومجموعة خدمات محددة ينجز أسرع من آخر يبدأ من قوالب متفرقة، لأن مسار الطلب والمساعد يُولَّدان من تلك المادة، ولا يكون المساعد أدق من الإجراءات التي تقف خلفه.',
     },
+    {
+      qEn: 'Who owns the site, the documents, and the client records after handover?',
+      aEn: 'You do. The site, its code, the content structure, and the data your clients upload are yours from the first invoice, and they are handed over in a form your team can keep running. The assistant layer is configured on top of your own procedures and content, so the same content source keeps producing the same pages and checklists after we step away. We do not hold your client documents on a separate system that only we can reach, and we do not keep the practice dependent on us to publish a service page or update a checklist. What we hand over is a site your team can edit, a set of procedures to keep the content current, and a portal your clients can keep using on their own.',
+      qAr: 'من يملك الموقع والمستندات وسجلات العملاء بعد التسليم؟',
+      aAr: 'أنتم. الموقع وشيفرته وبنية المحتوى والبيانات التي يرفعها عملاؤكم ملككم منذ فاتورة العمل الأولى، وتُسلَّم بصيغة يستطيع فريقكم تشغيلها. وتُبنى طبقة المساعد فوق إجراءاتكم ومحتواكم، فيبقى المصدر نفسه يُنتج الصفحات وقوائم التحقق بعد ابتعادنا. ولا نحتفظ بمستندات عملائكم في نظام منفصل لا يصل إليه سواك، ولا نترك المكتب معتمدًا علينا لنشر صفحة خدمة أو تحديث قائمة تحقق. وما نسلّمه هو موقع يستطيع فريقكم تعديله، ومجموعة إجراءات لإبقاء المحتوى محدَّثًا، وبوابة يستطيع عملاؤكم استخدامها وحدهم.',
+    },
+    {
+      qEn: 'Will the Arabic version work properly, including right-to-left layout?',
+      aEn: 'Yes. Both languages are built as one system rather than an Arabic page added to an English site. Every page, service description, checklist, portal screen, and assistant answer is written natively in Arabic and English, and the layout is right-to-left by default in the Arabic version rather than an English layout mirrored. Numbers, dates, and currencies stay readable, form fields and file uploads work in both directions, and the same content source drives both versions so a service page you update in Arabic appears in English without being rewritten twice.',
+      qAr: 'هل تعمل النسخة العربية بشكل صحيح، بما في ذلك اتجاه الكتابة من اليمين إلى اليسار؟',
+      aAr: 'نعم. تُبنى اللغتان كنظام واحد لا كصفحة عربية مضافة إلى موقع إنجليزي. فكل صفحة ووصف خدمة وقائمة تحقق وشاشة بوابة وإجابة مساعد تُكتب أصالةً بالعربية والإنجليزية، ويكون الاتجاه من اليمين إلى اليسار افتراضيًا في النسخة العربية لا تخطيطًا إنجليزيًا معكوسًا. وتبقى الأرقام والتواريخ والعملات مقروءة، وتعمل حقول النماذج ورفع الملفات في الاتجاهين، ويقود مصدر المحتوى نفسه النسختين، فيظهر تحديث صفحة الخدمة في العربية في الإنجليزية دون إعادة كتابتها مرتين.',
+    },
   ]
 
   const faqs = isArabic
@@ -248,6 +260,7 @@ export default async function AIWebsitesAccountingPage({ params }: Props) {
   const linkPlatforms = isArabic ? 'بناء منصات الأعمال' : 'business platform development'
   const linkLaw = isArabic ? 'مواقع الذكاء الاصطناعي لمكاتب المحاماة' : 'AI websites for law firms'
   const linkGov = isArabic ? 'مواقع الذكاء الاصطناعي لموردي الجهات الحكومية' : 'AI websites for government suppliers'
+  const linkLanding = isArabic ? 'تصميم صفحات الوصول' : 'landing page design'
 
   return (
     <>
@@ -566,6 +579,13 @@ export default async function AIWebsitesAccountingPage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkGov}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/services/landing-page-design-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkLanding}
           </Link>
         </div>
       </Section>
