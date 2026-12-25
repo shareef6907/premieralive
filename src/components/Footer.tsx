@@ -215,6 +215,21 @@ export default function Footer() {
               {isArabic ? 'كيف تجهّز موقعك لتصوير فيلم' : 'How to Prepare a Film Shoot Location'}
             </Link>
             <Link
+              href={`/${locale}/choose-the-right-film-for-your-business`}
+              style={{
+                fontFamily: 'var(--font-body)',
+                fontSize: 'var(--body-sm)',
+                color: 'rgba(245,244,240,0.55)',
+                textDecoration: 'none',
+                transition: 'color 0.2s',
+                lineHeight: 1.6,
+              }}
+              onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-text)')}
+              onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(245,244,240,0.55)')}
+            >
+              {isArabic ? 'كيف تختار الفيلم المناسب لعملك' : 'How to Choose the Right Film'}
+            </Link>
+            <Link
               href={`/${locale}/tv-commercial-production-saudi-arabia`}
               style={{
                 fontFamily: 'var(--font-body)',

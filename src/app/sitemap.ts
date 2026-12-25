@@ -125,6 +125,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // How AI changes website projects — practical guide for Saudi clients
     { url: `${BASE}/en/how-ai-changes-website-projects`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/how-ai-changes-website-projects`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
+    // How to choose the right film for your business — practical guide for Saudi clients
+    { url: `${BASE}/en/choose-the-right-film-for-your-business`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 },
+    { url: `${BASE}/ar/choose-the-right-film-for-your-business`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
     ...serviceUrls,
     ...marketingUrls,
   ]
