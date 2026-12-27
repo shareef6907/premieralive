@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: isArabic
-      ? 'مواقع الذكاء الاصطناعي لشركات الشحن واللوجستيات | بريمييرا لايف'
+      ? 'مواقع الذكاء الاصطناعي للشحن واللوجستيات | بريمييرا لايف'
       : 'AI Websites for Logistics Companies | Premiera Live',
     description: isArabic
       ? 'مواقع ثنائية اللغة لشركات الشحن واللوجستيات في السعودية — طلب عروض أسعار، تتبع الشحنات، وإثبات التسليم.'
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     openGraph: {
       title: isArabic
-        ? 'مواقع الذكاء الاصطناعي لشركات الشحن واللوجستيات | بريمييرا لايف'
+        ? 'مواقع الذكاء الاصطناعي للشحن واللوجستيات | بريمييرا لايف'
         : 'AI Websites for Logistics Companies | Premiera Live',
       description: isArabic
         ? 'نبني مواقع ثنائية اللغة لشركات الشحن والتخزين والخدمات اللوجستية في السعودية.'
@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     twitter: {
       card: 'summary_large_image',
       title: isArabic
-        ? 'مواقع الذكاء الاصطناعي لشركات الشحن واللوجستيات | بريمييرا لايف'
+        ? 'مواقع الذكاء الاصطناعي للشحن واللوجستيات | بريمييرا لايف'
         : 'AI Websites for Logistics Companies | Premiera Live',
       description: isArabic
         ? 'مواقع ثنائية اللغة لشركات الشحن واللوجستيات في السعودية.'
