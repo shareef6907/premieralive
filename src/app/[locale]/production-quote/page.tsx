@@ -9,7 +9,7 @@ export default async function Quote({ params }: { params: Promise<{ locale: stri
   setRequestLocale(locale)
   const ar = locale === 'ar'
   const films = [
-    { id: 'Fu8yty1d_9U', title: ar ? 'حفل تخرّج مدرسة سانت كريستوفر ٢٠٢٦' : "St Christopher’s School Graduation 2026" },
+    { id: 'Fu8yty1d_9U', title: ar ? 'حفل تخرّج مدرسة سانت كريستوفر 2026' : "St Christopher’s School Graduation 2026" },
     { id: '9D3mbt5LI8M', title: ar ? 'مجوهرات الحمراء • رمضان وعيد الأم' : 'Al Hamra Jewellery • Ramadan & Mother’s Day' },
     { id: '2GzlGqk-wdw', title: ar ? 'تغطية معرض' : 'Exhibition coverage' },
   ]
