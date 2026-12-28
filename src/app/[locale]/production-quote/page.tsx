@@ -11,6 +11,7 @@ export default async function Quote({ params }: { params: Promise<{ locale: stri
   const films = [
     { id: 'Fu8yty1d_9U', title: ar ? 'حفل تخرّج مدرسة سانت كريستوفر ٢٠٢٦' : "St Christopher’s School Graduation 2026" },
     { id: '9D3mbt5LI8M', title: ar ? 'مجوهرات الحمراء • رمضان وعيد الأم' : 'Al Hamra Jewellery • Ramadan & Mother’s Day' },
+    { id: '2GzlGqk-wdw', title: ar ? 'تغطية معرض' : 'Exhibition coverage' },
   ]
   return <div className={styles.page} dir={ar ? 'rtl' : 'ltr'}>
     <section className={styles.grid}>
@@ -24,7 +25,7 @@ export default async function Quote({ params }: { params: Promise<{ locale: stri
     </section>
     <section id="work" className={styles.work}>
       <h2>{ar ? 'من أعمالنا' : 'Selected work'}</h2>
-      <div>{films.map(({ id, title }) => <figure key={id} style={{ minWidth: 0 }}>
+      <div style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))' }}>{films.map(({ id, title }) => <figure key={id} style={{ minWidth: 0 }}>
         <iframe
           title={title}
           src={`https://www.youtube-nocookie.com/embed/${id}?playsinline=1&rel=0&hl=${ar ? 'ar' : 'en'}`}
