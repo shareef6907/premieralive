@@ -86,7 +86,7 @@ export default function Nav() {
 
           {/* Gold CTA button */}
           <a
-            href={`/${locale}#contact`}
+            href={pathname.endsWith('/production-quote') ? '#contact' : `/${locale}#contact`}
             style={{
               display: 'inline-flex',
               alignItems: 'center',
@@ -182,7 +182,7 @@ export default function Nav() {
             </a>
           ))}
           <a
-            href={`/${locale}#contact`}
+            href={pathname.endsWith('/production-quote') ? '#contact' : `/${locale}#contact`}
             onClick={() => setMenuOpen(false)}
             style={{
               fontFamily: 'var(--font-display)',

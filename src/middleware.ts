@@ -6,7 +6,9 @@ export function middleware(request: NextRequest) {
 
   // Redirect root to /en
   if (pathname === '/') {
-    return NextResponse.redirect(new URL('/en', request.url))
+    const target = request.nextUrl.clone()
+    target.pathname = '/en'
+    return NextResponse.redirect(target)
   }
 
   return NextResponse.next()
