@@ -105,6 +105,9 @@ export default async function LocaleLayout({
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', '${GOOGLE_ADS_ID}');
+            if (['www.premieralive.com', 'premieralive.com'].includes(window.location.hostname)) {
+              gtag('config', 'AW-18244169596');
+            }
           `}
         </Script>
         <Script
