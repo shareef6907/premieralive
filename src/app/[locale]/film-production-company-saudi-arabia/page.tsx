@@ -424,6 +424,13 @@ export default async function FilmProductionPage({ params }: Props) {
             {isArabic ? 'related:' : 'related:'}{' '}
           </span>
           <Link
+            href={`/${locale}/film-production-company-khobar`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {isArabic ? 'إنتاج الأفلام في الخبر' : 'film production in Al Khobar'}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
             href={`/${locale}/film-production-company-riyadh`}
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
