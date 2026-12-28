@@ -8,7 +8,10 @@ export default async function Quote({ params }: { params: Promise<{ locale: stri
   const { locale } = await params
   setRequestLocale(locale)
   const ar = locale === 'ar'
-  const films = ['Fu8yty1d_9U', '9D3mbt5LI8M']
+  const films = [
+    { id: 'Fu8yty1d_9U', title: ar ? 'حفل تخرّج مدرسة سانت كريستوفر ٢٠٢٦' : "St Christopher’s School Graduation 2026" },
+    { id: '9D3mbt5LI8M', title: ar ? 'مجوهرات الحمراء • رمضان وعيد الأم' : 'Al Hamra Jewellery • Ramadan & Mother’s Day' },
+  ]
   return <div className={styles.page} dir={ar ? 'rtl' : 'ltr'}>
     <section className={styles.grid}>
       <div>
@@ -21,9 +24,9 @@ export default async function Quote({ params }: { params: Promise<{ locale: stri
     </section>
     <section id="work" className={styles.work}>
       <h2>{ar ? 'من أعمالنا' : 'Selected work'}</h2>
-      <div>{films.map((id, index) => <figure key={id} style={{ minWidth: 0 }}>
+      <div>{films.map(({ id, title }) => <figure key={id} style={{ minWidth: 0 }}>
         <iframe
-          title={ar ? `بريمييرا لايف • الفيلم ${index + 1}` : `Premiera Live • Film ${index + 1}`}
+          title={title}
           src={`https://www.youtube-nocookie.com/embed/${id}?playsinline=1&rel=0&hl=${ar ? 'ar' : 'en'}`}
           style={{ display: 'block', width: '100%', aspectRatio: '16 / 9', border: 0, borderRadius: 10, marginBottom: 10 }}
           loading="lazy"
@@ -33,7 +36,7 @@ export default async function Quote({ params }: { params: Promise<{ locale: stri
         />
         <figcaption>
           <a href={`https://youtu.be/${id}`} target="_blank" rel="noopener noreferrer">
-            {ar ? `شاهد الفيلم ${index + 1} على يوتيوب` : `Watch film ${index + 1} on YouTube`} ↗
+            {title} ↗
           </a>
         </figcaption>
       </figure>)}</div>
