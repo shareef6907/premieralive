@@ -222,9 +222,9 @@ export default async function FilmProductionKhobarPage({ params }: Props) {
     },
     {
       qEn: 'How far in advance should we book a production in Al Khobar?',
-      aEn: 'For commercial, hospitality, and event work, two to three weeks is usually enough. Shoots inside a campus, a clinic, a hotel, or a working facility need more lead time, because filming approval, site access, and health and safety clearance have to be arranged with the location before a date can be confirmed.',
+      aEn: 'For commercial, hospitality, and event work, two to three weeks is usually enough. Shoots inside a campus, a clinic, a hotel, or a working facility need more lead time, because filming approval, site access, and health and safety clearance have to be arranged with the location before a date can be confirmed. Venues and crew bookings also fill up in the busy periods in the city, so earlier is better than optimistic.',
       qAr: 'قبل كم يومًا يجب أن نحجز إنتاجًا في الخبر؟',
-      aAr: 'تكفي ثلاثة إلى أربعة أسابيع لمعظم الأعمال التجارية وفنادق الضيافة والفعاليات. أما التصوير داخل حرم جامعي أو عيادة أو فندق أو منشأة قيد التشغيل فيحتاج مهلة أطول، لأن الموافقة على التصوير والدخول إلى الموقع واعتماد السلامة والصحة تُنسّق مع الموقع قبل تأكيد أي تاريخ.',
+      aAr: 'تكفي أسبوعين إلى ثلاثة أسابيع لمعظم الأعمال التجارية وفنادق الضيافة والفعاليات. أما التصوير داخل حرم جامعي أو عيادة أو فندق أو منشأة قيد التشغيل فيحتاج مهلة أطول، لأن الموافقة على التصوير والدخول إلى الموقع واعتماد السلامة والصحة تُنسّق مع الموقع قبل تأكيد أي تاريخ. كما تمتلئ القاعات وترتيبات الطاقم في مواسم ذروة النشاط في المدينة، فالتقديم أفضل من التفاؤل.',
     },
   ]
 
