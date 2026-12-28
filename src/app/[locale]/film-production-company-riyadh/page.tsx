@@ -66,17 +66,17 @@ export default async function FilmProductionRiyadhPage({ params }: Props) {
   const h1Ar = 'شركة إنتاج أفلام في الرياض'
 
   const heroEn =
-    'Premiera Live produces films in Riyadh for corporates, agencies, and government clients. Our crew travels from our base in Al Khobar with full equipment — cinema cameras, lighting, audio, and an in-house edit suite — and shoots on location across the capital: KAFD, KAFD Tower, Diriyah, King Abdullah Financial District, the diplomatic quarter, and the wider Riyadh region. Every stage from script to final delivery is handled by the same team, with no subcontracted freelancers and no coordination layers in between.'
+    "Our Al Khobar team travels to Riyadh for corporate interviews, conferences and brand films. We agree on the filming locations, crew access and delivery schedule with your project team before travel."
   const heroAr =
-    'تنتج بريمييرا لايف الأفلام في الرياض للشركات والوكالات والجهات الحكومية. ينتقل طاقمنا من مقرنا في الخبر بكامل المعدات — كاميرات سينمائية وإضاءة وصوت واستوديو مونتاج داخلي — ويصوّر في مواقع مختلفة في العاصمة: مركز الملك عبدالله المالي والدرعية والحي الدبلوماسي ومناطق الرياض كافة. تتولى المرحلة نفسها من السيناريو حتى التسليم النهائي الفريق نفسه، بلا مصوّرين مستقلين من الباطن وبلا طبقات تنسيق.'
+    "ينتقل فريقنا من الخبر إلى الرياض لتصوير المقابلات والمؤتمرات وأفلام العلامات التجارية. ننسّق مع فريقكم مواقع التصوير وتصاريح دخول الطاقم ومواعيد التسليم قبل السفر."
 
   const riyadhHeadingEn = 'Why Riyadh, why us'
   const riyadhHeadingAr = 'لماذا الرياض ولماذا نحن'
 
   const riyadhEn =
-    'Riyadh is the country’s commercial centre, and the bulk of our corporate, agency, and government work happens here. The city is also one of the most demanding locations in the region to film in: tight security perimeters around government districts, permits that take longer than the shoot itself, summer heat that reshapes outdoor schedules, and traffic windows that decide when a crew can actually move. We plan for all of that before we land. Our producers handle permits, location clearance, and the coordination with on-site security and protocol teams in advance, so the production day runs to the minute, not the hour. Because the same crew that briefs the project in Riyadh is the one that shoots it, edits it, and delivers it, decisions that would normally bounce between three parties are made on the call.'
+    "For a Riyadh conference, a speaker may only be available between sessions. We can reserve a quiet interview room near the stage, arrange a separate camera for the keynote and agree which clips your communications team needs before the event closes."
   const riyadhAr =
-    'الرياض المركز التجاري للبلاد، ويجري الجزء الأكبر من أعمالنا للشركات والوكالات والجهات الحكومية هنا. وتُعدّ المدينة من أكثر مواقع التصوير تطلبًا في المنطقة: أطواق أمنية مشددة حول الأحياء الحكومية، وتصاريح تستغرق وقتًا أطول من التصوير نفسه، وحرارة صيف تعيد تشكيل الجدول الخارجي، ونوافذ مرورية تحدد متى يستطيع الطاقم التنقل فعلًا. نخطط لكل ذلك قبل الوصول. يتولى منتجونا التصاريح والموافقات الأمنية والتنسيق مع فرق البروتوكول في الموقع مسبقًا، كي يسير يوم التصوير بدقائقه لا بساعاته. ولأن الطاقم نفسه الذي يستعرض المشروع في الرياض هو الذي يصوّره ويحرّره ويسلّمه، تُتخذ القرارات التي تتنقل عادة بين ثلاثة أطراف في المكالمة نفسها.'
+    "في مؤتمرات الرياض قد يتاح المتحدث لدقائق بين الجلسات. ننسّق مع المنظمين لتخصيص غرفة هادئة قرب المسرح للمقابلات وكاميرا منفصلة للكلمة الرئيسية، ونحدّد مسبقاً المقاطع التي يحتاجها فريق التواصل قبل الختام."
 
   const servicesHeadingEn = 'What we film in Riyadh'
   const servicesHeadingAr = 'ماذا نصوّر في الرياض'
@@ -444,6 +444,12 @@ export default async function FilmProductionRiyadhPage({ params }: Props) {
           {isArabic ? logisticsAr : logisticsEn}
         </p>
       </Section>
+
+      <aside style={{padding:'24px 0',borderTop:'1px solid #887454',margin:'36px auto',maxWidth:900}}>
+        <h2>{isArabic ? 'من أعمالنا في الخليج' : 'From our Gulf portfolio'}</h2>
+        <a href="https://youtu.be/2GzlGqk-wdw" target="_blank" rel="noopener noreferrer" style={{display:'block',padding:'14px 0',color:'var(--color-gold)'}}>{isArabic ? 'تغطية جناح الإمارات في معرض صنع في الخليج' : 'Exhibition coverage • UAE Pavilion at Made in GCC'} ↗</a>
+        <a href={`/${locale}/production-quote`} style={{textDecoration:'underline'}}>{isArabic ? 'اطلب عرض سعر للتصوير' : 'Request a filming quote'}</a>
+      </aside>
 
       {/* FAQ */}
       <Section elevated>

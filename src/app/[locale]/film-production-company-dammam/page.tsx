@@ -188,16 +188,16 @@ export default async function FilmProductionDammamPage({ params }: Props) {
   const logisticsHeadingAr = 'اللوجستيات بلغة واضحة'
 
   const logisticsEn =
-    'Dammam is the one market in the Kingdom where a production company can run a shoot without treating it as a travel project. Our equipment moves on our own vehicles from Al Khobar, so gear on set is not dependent on a third-party courier arriving on the same day we do. For work that extends north toward Jubail or east along the industrial route, the plan stays the same: same crew, same equipment, same producer model on the ground, with the schedule built around the distance rather than around a flight search. For multi-day shoots we place the crew close to the location set rather than near the city centre, because in the Dammam metro the difference between Dhahran and Dammam can be fifteen minutes on the map and considerably longer in traffic at the wrong hour. When a project genuinely sits outside the Kingdom, we handle flights and keep the same on-the-ground producer and the same equipment, so the standard of the film does not depend on where the work is.'
+    "For a Dammam industrial shoot, send the site entry procedure, shift schedule and any restrictions on what can appear in the background. We can plan interviews around safety briefings and reserve the right window to capture a production run."
   const logisticsAr =
-    'تمثّل الدمام السوق الوحيد في المملكة الذي يمكن لشركة إنتاج أن تنفذ فيه تصويرًا دون معاملته كمشروع سفر. تتحرك معداتنا على سياراتنا الخاصة من الخبر، فلا يرتبط وصول المعدات إلى الموقع بشركة شحن خارجية تصل في اليوم نفسه الذي نصل فيه. أما العمل الذي يمتد شمالًا نحو الجبيل أو شرقًا على الممر الصناعي، فالخطة تبقى نفسها: الطاقم نفسه والمعدات نفسها ونموذج المنتج نفسه في الموقع، مع جدول مبني على المسافة لا على البحث عن رحلة طيران. وفي التصويرات الممتدة على أيام نُضع الطاقم قريبًا من مجموعة المواقع لا من مركز المدينة، لأن فارق الدمام والظهران في نطاق المدينة قد يكون خمس عشرة دقيقة على الخريطة وأطول بكثير في حركة المرور في الساعة غير المناسبة. وحين يقع المشروع فعلًا خارج المملكة، نتكفل بحجز الرحلات ونبقي المنتج نفسه في الموقع والمعدات نفسها، فلا تعتمد جودة الفيلم على مكان العمل.'
+    "لتصوير منشأة صناعية في الدمام، أرسل إجراءات الدخول وجدول الورديات والقيود على ما يمكن إظهاره في الخلفية. نرتّب المقابلات حول مواعيد السلامة ونحدّد الوقت المناسب لتصوير خط الإنتاج."
 
   const faqData = [
     {
       qEn: 'Are you based in Dammam, or do you travel in from elsewhere?',
-      aEn: 'We are based in Al Khobar, in the same metro as Dammam and Dhahran, so we work Dammam as a local team — the crew, the equipment, and the edit suite are all minutes away, not flown in.',
+      aEn: "Our base is in nearby Al Khobar. We coordinate access and travel to Dammam with your site contact.",
       qAr: 'هل أنتم متمركزون في الدمام أم تصلون من مكان آخر؟',
-      aAr: 'مقرنا في الخبر، في النطاق نفسه الذي تقع فيه الدمام والظهران، ولذلك نعمل في الدمام كفريق محلي — الطاقم والمعدات واستوديو المونتاج كلها على مسافة دقائق لا مسافة رحلة.',
+      aAr: "مقرنا في الخبر، وننسّق مع مسؤول الموقع في الدمام مواعيد الوصول والدخول.",
     },
     {
       qEn: 'Do you also cover Dhahran and Jubail?',
@@ -445,6 +445,12 @@ export default async function FilmProductionDammamPage({ params }: Props) {
           {isArabic ? logisticsAr : logisticsEn}
         </p>
       </Section>
+
+      <aside style={{padding:'24px 0',borderTop:'1px solid #887454',margin:'36px auto',maxWidth:900}}>
+        <h2>{isArabic ? 'من أعمالنا في الخليج' : 'From our Gulf portfolio'}</h2>
+        <a href="https://youtu.be/2GzlGqk-wdw" target="_blank" rel="noopener noreferrer" style={{display:'block',padding:'14px 0',color:'var(--color-gold)'}}>{isArabic ? 'تغطية جناح الإمارات في معرض صنع في الخليج' : 'Exhibition coverage • UAE Pavilion at Made in GCC'} ↗</a>
+        <a href={`/${locale}/production-quote`} style={{textDecoration:'underline'}}>{isArabic ? 'اطلب عرض سعر للتصوير' : 'Request a filming quote'}</a>
+      </aside>
 
       {/* FAQ */}
       <Section elevated>

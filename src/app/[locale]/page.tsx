@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: isArabic
-      ? 'بريمييرا لايف | إنتاج أفلام وبث مباشر في السعودية'
-      : 'Premiera Live | Film Production & Streaming in Saudi Arabia',
+      ? 'شركة إنتاج أفلام في السعودية | بريمييرا لايف'
+      : 'Film Production Company in Saudi Arabia | Premiera Live',
     description: isArabic
       ? 'بريمييرا لايف شركة إنتاج سينمائي وبث مباشر من مقرها في الخبر. ننتج الأفلام التجارية وأفلام الشركات والوثائقيات والبث متعدد الكاميرات والفعاليات المباشرة.'
       : 'Premiera Live is a live streaming and film production company in Al Khobar, Saudi Arabia — commercial films, corporate videos, and live broadcasts.',
@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     openGraph: {
       title: isArabic
-        ? 'بريمييرا لايف | إنتاج أفلام وبث مباشر في السعودية'
-        : 'Premiera Live | Film Production & Streaming in Saudi Arabia',
+        ? 'شركة إنتاج أفلام في السعودية | بريمييرا لايف'
+        : 'Film Production Company in Saudi Arabia | Premiera Live',
       description: isArabic
         ? 'بريمييرا لايف شركة إنتاج سينمائي وبث مباشر من مقرها في الخبر بالسعودية.'
         : 'Premiera Live is a live streaming and film production company in Al Khobar producing across Saudi Arabia.',
@@ -52,16 +52,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           width: 1200,
           height: 630,
           alt: isArabic
-            ? 'بريمييرا لايف | إنتاج أفلام وبث مباشر في السعودية'
-            : 'Premiera Live | Film Production & Streaming in Saudi Arabia',
+            ? 'شركة إنتاج أفلام في السعودية | بريمييرا لايف'
+            : 'Film Production Company in Saudi Arabia | Premiera Live',
         },
       ],
     },
     twitter: {
       card: 'summary_large_image',
       title: isArabic
-        ? 'بريمييرا لايف | إنتاج أفلام وبث مباشر في السعودية'
-        : 'Premiera Live | Film Production & Streaming in Saudi Arabia',
+        ? 'شركة إنتاج أفلام في السعودية | بريمييرا لايف'
+        : 'Film Production Company in Saudi Arabia | Premiera Live',
       description: isArabic
         ? 'بريمييرا لايف شركة إنتاج سينمائي وبث مباشر من مقرها في الخبر بالسعودية.'
         : 'Premiera Live is a live streaming and film production company in Al Khobar producing across Saudi Arabia.',
@@ -81,6 +81,19 @@ export default async function Page({ params }: Props) {
       <IdentitySection />
       <IntroSection />
       <FeaturedProductionsSection />
+      <section style={{padding: 'clamp(36px,6vw,88px) 6vw', textAlign: 'center'}}>
+        <h2 style={{fontSize:'clamp(30px,4vw,52px)',fontFamily:'var(--font-display)'}}>
+          {locale === 'ar' ? 'أين نصوّر في السعودية؟' : 'Where we film in Saudi Arabia'}
+        </h2>
+        <p style={{margin:'16px auto 26px',maxWidth:680}}>
+          {locale === 'ar' ? 'ننطلق من الخبر لتصوير أفلام الشركات والوثائقيات والفعاليات في مدن المملكة.' : 'Based in Al Khobar, we travel across Saudi Arabia for corporate films, documentaries and events.'}
+        </p>
+        <nav aria-label={locale === 'ar' ? 'مدن التصوير' : 'Filming locations'} style={{display:'flex',flexWrap:'wrap',justifyContent:'center',gap:'12px 26px'}}>
+          {[["khobar","Al Khobar","الخبر"],["riyadh","Riyadh","الرياض"],["jeddah","Jeddah","جدة"],["dammam","Dammam","الدمام"],["jubail","Jubail","الجبيل"],["makkah","Makkah","مكة المكرمة"],["madinah","Madinah","المدينة المنورة"],["tabuk","Tabuk","تبوك"],["abha","Abha","أبها"]].map(([slug,en,ar]) =>
+            <a key={slug} style={{color:'var(--color-gold)', padding:'10px 0',textDecoration:'underline',textUnderlineOffset:5}} href={`/${locale}/film-production-company-${slug}`}>{locale === 'ar' ? ar : en}</a>
+          )}
+        </nav>
+      </section>
       <DivisionsSection />
       <GrowthSystemSection id="process" />
       <WhyBothSection />

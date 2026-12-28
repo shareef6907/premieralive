@@ -14,6 +14,9 @@ export default function Brief({ ar }: { ar: boolean }) {
   const body = encodeURIComponent(message)
   return <section id="contact" className={styles.brief}>
     <h2>{ar ? 'اطلب عرض سعر لمشروعك' : 'Request a project quote'}</h2>
+    <p style={{fontSize:15, margin:0, lineHeight:1.5}}>
+      {ar ? 'نخصّص هذا الرقم وواتساب لطلبات تصوير المشاريع فقط. لا نستقبل طلبات التوظيف أو السير الذاتية عبرهما.' : 'Calls and WhatsApp are for project quotes only. Please keep job applications and CVs off these lines.'}
+    </p>
     {fields.map((field,i) => {
       const update = (value: string) => set(old => old.map((v,j) => i === j ? value : v))
       return <label key={field}>{field}
@@ -27,7 +30,7 @@ export default function Brief({ ar }: { ar: boolean }) {
     <a className={styles.cta} href={'https://wa.me/'+phone+'?text='+body} target="_blank" rel="noopener noreferrer">{ar ? 'افتح الطلب في واتساب' : 'Open quote request in WhatsApp'}</a>
     <div className={styles.links}>
       <a href={'mailto:ceo@premieralive.com?subject='+encodeURIComponent(ar ? 'طلب عرض سعر' : 'Production quote request')+'&body='+body}>{ar ? 'افتح البريد الإلكتروني' : 'Open email draft'}</a>
-      <a href="tel:+966500440235">{ar ? 'اتصل بنا' : 'Call our team'}</a>
+      <a href="tel:+966500440235">{ar ? 'اتصل لطلب عرض سعر' : 'Call for a quote'}</a>
     </div>
   </section>
 }
