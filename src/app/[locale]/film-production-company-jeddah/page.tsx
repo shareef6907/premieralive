@@ -66,9 +66,9 @@ export default async function FilmProductionJeddahPage({ params }: Props) {
   const h1Ar = 'شركة إنتاج أفلام في جدة'
 
   const heroEn =
-    'Premiera Live produces films in Jeddah for companies, agencies, and project teams. Our crew travels from our base in Al Khobar with full equipment — cinema cameras, lighting, audio, and an in-house edit suite — and shoots across the city: the Corniche and the waterfront promenade, the historic district around Al-Balad, the Jeddah Central and its business towers, the port and industrial corridors along the coast, and the beaches and desert edges beyond the city limits. Every stage from script to final delivery is handled by the same team, with no subcontracted freelancers and no coordination layers in between.'
+    "We travel from Al Khobar to Jeddah for commercial films, conferences and hospitality photography. For a waterfront shoot, we plan around daylight, guest privacy and the access arrangements agreed with your venue."
   const heroAr =
-    'تنتج بريمييرا لايف الأفلام في جدة للشركات والوكالات وفرق المشاريع. ينتقل طاقمنا من مقرنا في الخبر بكامل المعدات — كاميرات سينمائية وإضاءة وصوت واستوديو مونتاج داخلي — ويصوّر في أنحاء المدينة: الكورنيش والممشى على الواجهة البحرية، والحي التاريخي حول البلد، وجدة سنترال وأبراجها، والميناء والممرات الصناعية على الساحل، والشواطئ وحواف الصحراء خارج حدود المدينة. تتولى المرحلة نفسها من السيناريو حتى التسليم النهائي الفريق نفسه، بلا مصوّرين مستقلين من الباطن وبلا طبقات تنسيق.'
+    "ينتقل فريقنا من الخبر إلى جدة لتصوير الأفلام الإعلانية والمؤتمرات ومنشآت الضيافة. وعند التصوير على الواجهة البحرية نراعي ضوء النهار وخصوصية الضيوف وأوقات الدخول المتفق عليها مع إدارة الموقع."
 
   const jeddahHeadingEn = 'Why Jeddah, why us'
   const jeddahHeadingAr = 'لماذا جدة ولماذا نحن'
@@ -446,6 +446,12 @@ export default async function FilmProductionJeddahPage({ params }: Props) {
           {isArabic ? logisticsAr : logisticsEn}
         </p>
       </Section>
+
+      <aside style={{padding:'24px 0',borderTop:'1px solid #887454',margin:'36px auto',maxWidth:900}}>
+        <h2>{isArabic ? 'من أعمالنا في الخليج' : 'From our Gulf portfolio'}</h2>
+        <a href="https://youtu.be/9D3mbt5LI8M" target="_blank" rel="noopener noreferrer" style={{display:'block',padding:'14px 0',color:'var(--color-gold)'}}>{isArabic ? 'فيلم إعلاني لمجوهرات الحمراء' : 'Commercial film • Al Hamra Jewellery'} ↗</a>
+        <a href={`/${locale}/production-quote`} style={{textDecoration:'underline'}}>{isArabic ? 'اطلب عرض سعر للتصوير' : 'Request a filming quote'}</a>
+      </aside>
 
       {/* FAQ */}
       <Section elevated>

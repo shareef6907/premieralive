@@ -63,14 +63,14 @@ export default async function FilmProductionPage({ params }: Props) {
   const cornerstoneLabel = isArabic ? 'شركة إنتاج أفلام في السعودية' : 'Film Production Company in Saudi Arabia'
   const h1En = 'Film Production Company in Saudi Arabia'
   const h1Ar = 'شركة إنتاج أفلام في السعودية'
-  const heroEn = 'Premiera Live is a film production company based in Al Khobar, producing commercial films, corporate videos, documentaries, professional photography, and animation for businesses across Saudi Arabia. Every frame is shot by our own crew, on our own cinema cameras, and finished in-house — no subcontracted freelancers, no coordination layers, one team accountable from the first call to the final delivery.'
-  const heroAr = 'تعمل بريمييرا لايف شركةَ إنتاج أفلام من مقرها في الخبر، وننتج الأفلام التجارية وأفلام الشركات والوثائقيات والتصوير الاحترافي والرسوم المتحركة للشركات في أنحاء السعودية. يصوّر طاقمنا كل لقطة بكاميراتنا السينمائية، وننهي كل شيء داخليًا — بلا مصوّرين مستقلين من الباطن، وبلا طبقات تنسيق، وبفريق واحد مسؤول من أول مكالمة حتى التسليم النهائي.'
+  const heroEn = "Premiera Live is a film production company based in Al Khobar, Saudi Arabia. We make company profiles, industrial documentaries, commercials and event films. Tell us who needs to see your film and where it will be shown so we can recommend a format, crew and shooting schedule."
+  const heroAr = "تتخذ بريمييرا لايف من الخبر مقراً لإنتاج أفلام الشركات والوثائقيات الصناعية والإعلانات وتغطية الفعاليات في السعودية. أخبرنا بمن سيشاهد الفيلم وأين سيُعرض لنقترح أسلوب التصوير وحجم الفريق والجدول المناسب."
   const produceHeadingEn = 'What we produce'
   const produceHeadingAr = 'ما الذي ننتجه'
-  const whyHeadingEn = 'Why a production company, not an agency'
-  const whyHeadingAr = 'لماذا شركة إنتاج، لا وكالة'
-  const whyEn = 'Agencies coordinate. Production companies produce. When you hire an agency, your film is briefed to a freelancer the agency has never filmed with; when the freelancer is busy, your shoot slips, and when the result disappoints, the layers blame each other.\nWe own every stage — direction, cameras, lighting, sound, edit, colour, and delivery — with the same team on every project. That is why the work holds a consistent standard, why timelines hold, and why one phone number is responsible for the outcome. And because we also build websites and run marketing in-house, the film you invest in is planned for where it will actually live: your site, your campaigns, your channels.'
-  const whyAr = 'تنسّق الوكالات، وتُنتج شركات الإنتاج. حين تتعاقد مع وكالة، يُرسل فيلمك بريفًا إلى مصوّر مستقل لم تصوّر معه الوكالة من قبل؛ وحين ينشغل، يتأخر تصويرك؛ وحين تخيّب النتيجة، تتبادل الطبقات اللوم.\nنملك كل مرحلة — الإخراج والكاميرات والإضاءة والصوت والمونتاج والألوان والتسليم — بالفريق نفسه في كل مشروع. لهذا يحافظ العمل على مستوى ثابت، وتصمد الجداول، ويتحمّل رقم هاتف واحد مسؤولية النتيجة. ولأننا نبني المواقع وندير التسويق داخليًا أيضًا، نخطط الفيلم الذي تستثمر فيه للمكان الذي سيعيش فيه فعلًا: موقعك وحملاتك وقنواتك.'
+  const whyHeadingEn = "What should go in a production brief?"
+  const whyHeadingAr = "ماذا نحتاج لإعداد عرض السعر؟"
+  const whyEn = "For a company profile, send the names of the people available for interviews and the sites we can show. For a factory film, flag restricted areas, safety induction times and production stages that happen only once per shift. For exhibitions, share the stand number, demonstration schedule and the time you need the first edited clips. Confirm whether you need Arabic or English narration, subtitles and vertical edits as well as the main film."
+  const whyAr = "لفيلم تعريفي، حدّد المتحدثين والمواقع المتاحة للتصوير. ولتصوير مصنع، اذكر المناطق المحظورة ومواعيد تعليمات السلامة ومراحل التشغيل التي لا تتكرر خلال الوردية. وللمعارض، أرسل رقم الجناح ومواعيد العروض ووقت تسليم أول مقطع. حدّد أيضاً لغة التعليق الصوتي وحاجتك إلى ترجمة أو نسخ عمودية للمنصات الاجتماعية."
   const citiesHeadingEn = 'Where we film'
   const citiesHeadingAr = 'أين نصوّر'
   const citiesEn = "We are the Eastern Province's local production company — Al Khobar, Dammam, Dhahran, and Jubail are home ground, with no travel premium and no imported crews. We also produce across Riyadh, Jeddah, and the wider Kingdom, and our team has filmed throughout the Gulf for over fifteen years."
@@ -241,6 +241,21 @@ export default async function FilmProductionPage({ params }: Props) {
         }}>
           {isArabic ? heroAr : heroEn}
         </p>
+      </section>
+
+      <section style={{margin:'36px auto',maxWidth:1100}}>
+        <h2 style={{fontSize:'clamp(24px,3vw,36px)',marginBottom:16}}>{isArabic ? 'نماذج من أعمالنا في الخليج' : 'Selected Gulf productions'}</h2>
+        <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,290px),1fr))',gap:20}}>
+          {[
+            ['2GzlGqk-wdw', 'Made in GCC • UAE Pavilion', 'جناح الإمارات في معرض صنع في الخليج'],
+            ['9D3mbt5LI8M', 'Al Hamra Jewellery • Ramadan and Mother’s Day', 'مجوهرات الحمراء • رمضان وعيد الأم'],
+            ['Fu8yty1d_9U', 'St Christopher’s School Graduation 2026', 'حفل تخرّج مدرسة سانت كريستوفر 2026'],
+          ].map(([id,en,ar]) => <figure key={id}>
+            <iframe title={isArabic ? ar : en} src={`https://www.youtube-nocookie.com/embed/${id}?playsinline=1&rel=0&hl=${locale}`} loading="lazy" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" style={{width:'100%',aspectRatio:'16 / 9',border:0,borderRadius:10}} />
+            <figcaption>{isArabic ? ar : en}</figcaption>
+          </figure>)}
+        </div>
+        <a style={{display:'inline-block',color:'var(--color-gold)',marginTop:24,textDecoration:'underline'}} href={`/${locale}/production-quote`}>{isArabic ? 'اطلب عرض سعر لمشروعك' : 'Request a production quote'}</a>
       </section>
 
       {/* What we produce — 8 blocks */}

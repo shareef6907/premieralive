@@ -108,15 +108,15 @@ export default function HeroSection() {
         <h1 style={{
           fontFamily: 'var(--font-display)',
           fontSize: 'var(--h1)',
-          lineHeight: 1.05,
+          lineHeight: isArabic ? 1.35 : 1.05,
           color: 'var(--color-text)',
           letterSpacing: '0.01em',
           marginBottom: '1.75rem',
           maxWidth: '18ch',
         }}>
           {isArabic
-            ? 'تستحق كل علامةٍ عظيمة قصةً عظيمة'
-            : 'EVERY GREAT BUSINESS DESERVES A GREAT STORY'}
+            ? 'شركة إنتاج أفلام في السعودية'
+            : 'Film Production Company in Saudi Arabia'}
         </h1>
 
         {/* Sub */}
@@ -129,8 +129,8 @@ export default function HeroSection() {
           marginBottom: '2.5rem',
         }}>
           {isArabic
-            ? 'نصنع إنتاجاً سينمائياً وتجارب رقمية تساعد الأعمال على التواصل والانطلاق والنمو.'
-            : 'We create cinematic productions and digital experiences that help businesses communicate, launch, and grow.'}
+            ? 'تستحق كل علامةٍ عظيمة قصةً عظيمة.'
+            : 'Every great business deserves a great story.'}
         </p>
 
         {/* Buttons */}

@@ -61,9 +61,9 @@ export default async function FilmProductionKhobarPage({ params }: Props) {
   const h1Ar = 'شركة إنتاج أفلام في الخبر'
 
   const heroEn =
-    'Premiera Live is a film production company in Al Khobar. This is our home, not a stop on a schedule: the crew, the camera and lighting package, the sound kit, and the edit suite are all here, and the work travels out from here rather than arriving with us. For clients in Al Khobar, Dhahran, Dammam, and the wider Eastern Province, that changes the practical shape of a production more than any creative decision does. A camera can be on the Corniche in the morning and inside a rehearsal space in Dhahran by the afternoon. A reshoot costs a phone call rather than a flight booking. An equipment failure is solved in an hour because the backup kit is in the same city. And you are working with the team that will edit your film, because post-production is finished in the building behind the crew rather than in a facility on another continent. We shoot the coastline, the hotels and restaurants along it, the corporate campuses, the industrial and energy corridor that runs north, the universities, the clinics, and the events that fill the calendar of the Eastern Province. We produce commercial films, corporate videos, documentaries, professional photography, and event coverage for the organisations that work here.'
+    "Premiera Live is based in Al Khobar. We film company profiles, interviews, hospitality campaigns and events in the city. For a project that spans a Khobar office, a Dhahran meeting and a Dammam site, we plan the route around access windows and the people you need on camera."
   const heroAr =
-    'بريمييرا لايف شركة إنتاج أفلام في الخبر. وهذا مقرنا، لا محطة في جدول سفر: الطاقم وحزمة الكاميرات والإضاءة ومعدات الصوت واستوديو المونتاج كلها هنا، والعمل ينطلق من هنا بدل أن يصل معنا. وللعملاء في الخبر والظهران والدمام وأوسع المنطقة الشرقية، يغيّر ذلك الشكل العملي للإنتاج أكثر مما يغيّره أي قرار إبداعي. فالكاميرا تكون على الكورنيش في الصباح وداخل مساحة تدريب في الظهران بعد الظهر. وإعادة التصوير تكلّف مكالمة هاتفية لا حجز رحلة جوية. والعطل في المعدات يُحل في ساعة لأن النسخة الاحتياطية في المدينة نفسها. وتعمل مع الفريق الذي سينتج فيلمك، لأن ما بعد الإنتاج يُنجز في المبنى نفسه الذي يقع فيه الطاقم، لا في منشأة على قارة أخرى. نصوّر الساحل، والفنادق والمطاعم على امتداده، وحرمان الشركات، والممر الصناعي وطاقة الطاقة الممتدة شمالًا، والجامعات، والعيادات، والفعاليات التي تملأ تقويم المنطقة الشرقية. وننتج الأفلام التجارية وأفلام الشركات والوثائقيات والتصوير الاحترافي وتغطية الفعاليات للمنظمات التي تعمل هنا.'
+    "نعمل من مقرنا في الخبر على تصوير أفلام الشركات والمقابلات وحملات الضيافة والفعاليات. وإذا جمع المشروع بين مكتب في الخبر واجتماع في الظهران وموقع في الدمام، نرتب التصوير وفق أوقات الدخول وتفرّغ المتحدثين."
 
   const regionHeadingEn = 'Filming on the Gulf coast, where the light behaves differently'
   const regionHeadingAr = 'التصوير على ساحل الخليج، حيث يتصرف الضوء على نحو مختلف'
@@ -191,9 +191,9 @@ export default async function FilmProductionKhobarPage({ params }: Props) {
   const logisticsHeadingAr = 'لماذا يغيّر الطاقم المحلي الأرقام'
 
   const logisticsEn =
-    'Being based in Al Khobar is not a marketing line, it is a production decision with measurable consequences. Nothing has to be shipped in: the camera, lighting, sound, and support equipment are already in the building, and a second unit for a multi-camera event is already in the same city. Nothing has to be flown out either. A reshoot in Al Khobar or Dhahran is scheduled in days rather than weeks, because the same crew, the same kit, and the same edit suite are available and the travel never has to be authorised. For clients outside the province the base is still an advantage, because a local producer can scout a location, check the light, and walk the site in an afternoon and still make a crew call the next morning, which is a rhythm that is difficult to sustain from another city. The practical effect on a client is simple. It shows up in the schedule, because a shoot day in the Eastern Province does not carry the overhead that a travelling shoot carries, and that time can go back into the shoot itself. It shows up in the reshoot, because a correction to a shot is a phone call rather than a new production. And it shows up in the relationship, because the person who scoped your project is the person who is on set and the person who cuts the film, and there is no handover between three suppliers to explain what the film was meant to do.'
+    "For a hotel film on the Corniche, we can plan quiet interior shots before guests arrive, schedule interviews away from service hours and reserve the evening for waterfront exteriors. Let us know which spaces must stay open and who can approve filming on the day."
   const logisticsAr =
-    'إن كان مقرنا في الخبر، فهو قرار إنتاج له نتائج يمكن قياسها، لا عبارة تسويقية. لا شيء يحتاج إلى شحنٍ وارد: الكاميرا والإضاءة والصوت ومعدات الدعم موجودة في المبنى، ووحدة تصوير ثانية لفعالية متعددة الكاميرات موجودة في المدينة نفسها. ولا شيء يحتاج إلى سفر خارج أيضًا. فإعادة التصوير في الخبر أو الظهران تُجدول في أيام لا أسابيع، لأن الطاقم نفسه والمعدات نفسها واستوديو المونتاج نفسه متاحة ولا يحتاج السفر إلى تصديق. وللعملاء خارج المنطقة يبقى المقر ميزة، لأن منتجًا محليًا يستطيع استكشاف الموقع والتحقق من الضوء وسير العمل في أصيل واحد، ولا يزال يستطيع عقد طاقم في صباح اليوم التالي، وهذا إيقاع يصعب الحفاظ عليه من مدينة أخرى. والأثر العملي على العميل بسيط. فهو يظهر في الجدول، لأن يوم تصوير في المنطقة الشرقية لا يحمل ما يحمله التصوير المسافر من وزن إضافي، والوقت الذي كان سيستهلكه التنقل يمكن أن يعود إلى التصوير نفسه. وهو يظهر في إعادة التصوير، لأن تصحيح لقطة يكون مكالمة لا إنتاجًا جديدًا. وهو يظهر في العلاقة، لأن الشخص الذي حدّد نطاق مشروعك هو نفسه من يقف في الموقع ونفسه من ينتج الفيلم، ولا حاجة إلى تسليم المشروع بين ثلاثة موردين لشرح ما كان الفيلم يفترض أن يؤديه.'
+    "لتصوير فندق على الكورنيش، نخطط للقطات الداخلية قبل وصول الضيوف، ونختار للمقابلات وقتاً هادئاً، ونخصص المساء لتصوير الواجهة البحرية. أخبرنا بالمساحات التي يجب أن تبقى مفتوحة وبالشخص المخوّل بالموافقة على التصوير."
 
   const faqData = [
     {
@@ -461,6 +461,12 @@ export default async function FilmProductionKhobarPage({ params }: Props) {
           {isArabic ? logisticsAr : logisticsEn}
         </p>
       </Section>
+
+      <aside style={{padding:'24px 0',borderTop:'1px solid #887454',margin:'36px auto',maxWidth:900}}>
+        <h2>{isArabic ? 'من أعمالنا في الخليج' : 'From our Gulf portfolio'}</h2>
+        <a href="https://youtu.be/Fu8yty1d_9U" target="_blank" rel="noopener noreferrer" style={{display:'block',padding:'14px 0',color:'var(--color-gold)'}}>{isArabic ? 'تغطية حفل تخرّج مدرسة سانت كريستوفر' : 'Graduation coverage • St Christopher’s School'} ↗</a>
+        <a href={`/${locale}/production-quote`} style={{textDecoration:'underline'}}>{isArabic ? 'اطلب عرض سعر للتصوير' : 'Request a filming quote'}</a>
+      </aside>
 
       {/* FAQ */}
       <Section elevated>

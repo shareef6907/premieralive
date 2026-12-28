@@ -51,6 +51,9 @@ export default function FloatingContact() {
   return () => obs.disconnect();
  }, [pathname]);
 
+ // The dedicated quote page has its own contact buttons and project-only notice.
+ if (pathname.endsWith('/production-quote')) return null;
+
  const wrapperClass = [
   'fixed right-4 z-[9999] flex flex-col gap-3 md:right-6',
   'transition-opacity duration-200',
