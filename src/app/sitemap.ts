@@ -128,6 +128,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // AI websites for logistics and freight companies — use-case landing under the digital pillar
     { url: `${BASE}/en/ai-websites-for-logistics-freight-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/ai-websites-for-logistics-freight-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.7 },
+    // AI websites for car dealerships and vehicle service companies — use-case landing under the digital pillar
+    { url: `${BASE}/en/ai-websites-for-automotive-dealers-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.8 },
+    { url: `${BASE}/ar/ai-websites-for-automotive-dealers-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.7 },
     // How AI changes website projects — practical guide for Saudi clients
     { url: `${BASE}/en/how-ai-changes-website-projects`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/how-ai-changes-website-projects`, changeFrequency: 'monthly' as const, priority: 0.7 },
