@@ -577,6 +577,13 @@ export default async function FilmProductionPage({ params }: Props) {
           >
             {isArabic ? 'إنتاج الأفلام الوثائقية' : 'documentary production'}
           </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/industrial-safety-film-production-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {isArabic ? 'إنتاج أفلام السلامة والصناعة' : 'industrial and safety film production'}
+          </Link>
         </div>
       </Section>
 

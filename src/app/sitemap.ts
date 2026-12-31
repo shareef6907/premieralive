@@ -77,6 +77,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Documentary production — service-angle landing under the film production pillar
     { url: `${BASE}/en/documentary-production-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/documentary-production-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.7 },
+    // Industrial and safety film production — service-angle landing under the film production pillar
+    { url: `${BASE}/en/industrial-safety-film-production-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.8 },
+    { url: `${BASE}/ar/industrial-safety-film-production-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.7 },
     // How to brief a film production company — practical guide for Saudi clients
     { url: `${BASE}/en/how-to-brief-a-film-production-company`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/how-to-brief-a-film-production-company`, changeFrequency: 'monthly' as const, priority: 0.7 },
