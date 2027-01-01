@@ -523,6 +523,13 @@ export default async function FilmProductionPage({ params }: Props) {
           </Link>
           <span style={{ color: 'var(--color-text-faint)' }}>·</span>
           <Link
+            href={`/${locale}/how-long-does-a-film-take-to-produce`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {isArabic ? 'كم يستغرق إنتاج الفيلم' : 'how long a film takes to produce'}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
             href={`/${locale}/choose-the-right-film-for-your-business`}
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
