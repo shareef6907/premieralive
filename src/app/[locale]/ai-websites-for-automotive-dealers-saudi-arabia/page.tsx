@@ -253,6 +253,7 @@ export default async function AIWebsitesAutomotivePage({ params }: Props) {
   const linkRiyadh = isArabic ? 'مواقع الذكاء الاصطناعي للرياض' : 'AI websites for Riyadh'
   const linkAIChange = isArabic ? 'كيف يغيّر الذكاء الاصطناعي مشاريع المواقع' : 'how AI changes website projects'
   const linkLogistics = isArabic ? 'مواقع الذكاء الاصطناعي لشركات الشحن واللوجستيات' : 'AI websites for logistics and freight companies'
+  const linkHomeServices = isArabic ? 'مواقع الذكاء الاصطناعي للخدمات المنزلية' : 'AI websites for home services'
 
   return (
     <>
@@ -601,6 +602,13 @@ export default async function AIWebsitesAutomotivePage({ params }: Props) {
             style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
           >
             {linkLogistics}
+          </Link>
+          <span style={{ color: 'var(--color-text-faint)' }}>·</span>
+          <Link
+            href={`/${locale}/ai-websites-for-home-services-saudi-arabia`}
+            style={{ color: 'var(--color-gold)', textDecoration: 'none' }}
+          >
+            {linkHomeServices}
           </Link>
           <span style={{ color: 'var(--color-text-faint)' }}>·</span>
           <Link
