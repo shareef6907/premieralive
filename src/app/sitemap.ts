@@ -134,6 +134,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // AI websites for car dealerships and vehicle service companies — use-case landing under the digital pillar
     { url: `${BASE}/en/ai-websites-for-automotive-dealers-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/ai-websites-for-automotive-dealers-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.7 },
+    // AI websites for home service companies — use-case landing under the digital pillar
+    { url: `${BASE}/en/ai-websites-for-home-services-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.8 },
+    { url: `${BASE}/ar/ai-websites-for-home-services-saudi-arabia`, changeFrequency: 'monthly' as const, priority: 0.7 },
     // How long does a film take to produce — practical guide for Saudi clients
     { url: `${BASE}/en/how-long-does-a-film-take-to-produce`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${BASE}/ar/how-long-does-a-film-take-to-produce`, changeFrequency: 'monthly' as const, priority: 0.7 },
